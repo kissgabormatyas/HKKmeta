@@ -1,5 +1,5 @@
 {
-  "description": "A két TOP100 riport hiányzó költségadatai, a lapkereső lapképe alapján ellenőrizve. Az X és ? kifejezéseket a számítás alakítja át.",
+  "description": "Lapkereső-lapképek alapján ellenőrzött költségkiegészítések: az eredeti két TOP100 riport 23 bejegyzése és a 117 további változó költségű lap. Az X-es kifejezések és a nyomtatott ? jelek változatlanul szerepelnek. A lista az Új szabályok és a 266-os, illetve 268-as kiadás lapképei alapján ellenőrzött idézési költségeit is tartalmazza. A HKK Lapkereső tokenlistáján található lapok ellenőrzött idézési költségeit is tartalmazza.",
   "reviewedAt": "2026-10-12",
   "cards": [
     {
@@ -233,6 +233,3974 @@
         "mana": "X"
       },
       "source": "https://lapkereso.hkk.hu/lap/solisar_auraja_2026/11805"
+    },
+    {
+      "id": 10941,
+      "name": "A behemótok végzete",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "3-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/a_behemotok_vegzete/10941",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 7230,
+      "name": "Achát gólem (új)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "3+X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/achat_golem_uj/7230",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10838,
+      "name": "Agytaposás (2024)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": 2,
+        "nekron": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/agytaposas_2024/10838",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 12038,
+      "name": "Apróság olvasztó",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "3-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/aprosag_olvaszto/12038",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10908,
+      "name": "Árnyékláng",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/arnyeklang/10908",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11155,
+      "name": "Az agy kifacsarása (2025)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/az_agy_kifacsarasa_2025/11155",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 12060,
+      "name": "Az élet teremtése (2026)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "?"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/az_elet_teremtese_2026/12060",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11802,
+      "name": "Az igaz hit bajnoka",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/az_igaz_hit_bajnoka/11802",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10350,
+      "name": "Bizalmi válság (2023)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "3-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/bizalmi_valsag_2023/10350",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10685,
+      "name": "Bolesh, az óriáspók",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": 1,
+        "zanszilank": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/bolesh_az_oriaspok/10685",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 12077,
+      "name": "Bomtar kastélya (2026)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "builder": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/bomtar_kastelya_2026/12077",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11223,
+      "name": "Borostyánba zárva",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X-1"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/borostyanba_zarva/11223",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11297,
+      "name": "Burjánzó sav",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/burjanzo_sav/11297",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 12053,
+      "name": "Cifra palota",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "builder": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/cifra_palota/12053",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10481,
+      "name": "Creshif, az orgyilkos (2023)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/creshif_az_orgyilkos_2023/10481",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11187,
+      "name": "Csontváz Lord (2025)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/csontvaz_lord_2025/11187",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10972,
+      "name": "Démonfatty",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/demonfatty/10972",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11780,
+      "name": "Dexter, a quwargkutató (2026)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "3-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/dexter_a_quwargkutato_2026/11780",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11383,
+      "name": "Dontian, a sárkánykirály",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/dontian_a_sarkanykiraly/11383",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10705,
+      "name": "Drakolder csel",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/drakolder_csel/10705",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11637,
+      "name": "Drakolder negátor (2026)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "3-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/drakolder_negator_2026/11637",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10387,
+      "name": "Drakolder provokátor (2023)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": 1,
+        "zanszilank": "3-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/drakolder_provokator_2023/10387",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11748,
+      "name": "Égi marsall",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "1+X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/egi_marsall/11748",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10422,
+      "name": "Eldobott ócskaságok",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "zanszilank": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/eldobott_ocskasagok/10422",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10852,
+      "name": "Elsorvasztás",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/elsorvasztas/10852",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11630,
+      "name": "Esti mese",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "3-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/esti_mese/11630",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11212,
+      "name": "Ezeréves horgony",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "szk": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/ezereves_horgony/11212",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11344,
+      "name": "Fantomsárkányok (2025)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/fantomsarkanyok_2025/11344",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10725,
+      "name": "Felhőkaszárnya",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "zanszilank": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/felhokaszarnya/10725",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10692,
+      "name": "Felnövekvő nemzedék (2024)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "4-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/felnovekvo_nemzedek_2024/10692",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10250,
+      "name": "Földanya (2023)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/foldanya_2023/10250",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10272,
+      "name": "Forrófejű minotaurusz",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "zanszilank": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/forrofeju_minotaurusz/10272",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11741,
+      "name": "Fr'ngekar demonstrátor (2026)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X+1"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/frngekar_demonstrator_2026/11741",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11603,
+      "name": "Genpőc trükkje  (2026)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "4-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/genpoc_trukkje__2026/11603",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11389,
+      "name": "Goblin kasszafúró",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "szk": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/goblin_kasszafuro/11389",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11673,
+      "name": "Goblin logisztikus (2026)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/goblin_logisztikus_2026/11673",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11334,
+      "name": "Goblin pálcatörő",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/goblin_palcatoro/11334",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10423,
+      "name": "Gólemgyurmázás (2023)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "?"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/golemgyurmazas_2023/10423",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11020,
+      "name": "Gömbláng sárkány",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/gomblang_sarkany/11020",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10911,
+      "name": "Gorbog, az őssárkány",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "10-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/gorbog_az_ossarkany/10911",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10259,
+      "name": "Gruangdag (2023)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/gruangdag_2023/10259",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10215,
+      "name": "Hendiala (2023)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/hendiala_2023/10215",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10538,
+      "name": "Hran-hyo-lin császárnő",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/hran-hyo-lin_csaszarno/10538",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10403,
+      "name": "Imperius",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/imperius/10403",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10248,
+      "name": "Istarian (2023)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/istarian_2023/10248",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11082,
+      "name": "Jégcsóva (2025)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/jegcsova_2025/11082",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10824,
+      "name": "Jégsörényű pegazus",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/jegsorenyu_pegazus/10824",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11674,
+      "name": "Káoszgoblin (2026)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kaoszgoblin_2026/11674",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11451,
+      "name": "Karácsonyi angyalok",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": 1,
+        "zanszilank": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/karacsonyi_angyalok/11451",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 12063,
+      "name": "Kianit sárkány",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kianit_sarkany/12063",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10720,
+      "name": "Ködtutaj",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "zanszilank": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kodtutaj/10720",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10388,
+      "name": "Kronis, az időugró",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kronis_az_idougro/10388",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 7920,
+      "name": "Kyb'er, a csontangyal",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kyber_a_csontangyal/7920",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 9242,
+      "name": "Kyb'er, a csontangyal (2020)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kyber_a_csontangyal_2020/9242",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10687,
+      "name": "Lélekvándorlás (2024)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": 1,
+        "zanszilank": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/lelekvandorlas_2024/10687",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11668,
+      "name": "Lestinoh, a teknős legenda (2026)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/lestinoh_a_teknos_legenda_2026/11668",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11708,
+      "name": "Lohd Haven munkaszehződése",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "2-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/lohd_haven_munkaszehzodese/11708",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10606,
+      "name": "Lúcia haragja",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "zanszilank": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/lucia_haragja/10606",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11659,
+      "name": "Lunarisz, az éjszaka úrnője",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/lunarisz_az_ejszaka_urnoje/11659",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11056,
+      "name": "Mágiaelementál",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "4-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/magiaelemental/11056",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 1193,
+      "name": "Manacsapda",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "?"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/manacsapda/1193",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10689,
+      "name": "Méregelementál (2024)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X",
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/meregelemental_2024/10689",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11209,
+      "name": "Méreghullám (2025)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "4-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/mereghullam_2025/11209",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10795,
+      "name": "Minotaurusz erőművész",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "4-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/minotaurusz_eromuvesz/10795",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10737,
+      "name": "Monozoid (2024)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "4-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/monozoid_2024/10737",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10228,
+      "name": "Morgan (2023)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/morgan_2023/10228",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 12054,
+      "name": "Motyogó bajnok",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "6-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/motyogo_bajnok/12054",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10121,
+      "name": "Mt'muram, világok felzabálója",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "4-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/mtmuram_vilagok_felzabaloja/10121",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10241,
+      "name": "Napkirály (2023)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/napkiraly_2023/10241",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10216,
+      "name": "Neutralizálás",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/neutralizalas/10216",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10200,
+      "name": "Okulüpaj (2023)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/okulupaj_2023/10200",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11617,
+      "name": "Orgling bűzisten (2026)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/orgling_buzisten_2026/11617",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11626,
+      "name": "Orkantó, a pusztító (2026)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/orkanto_a_pusztito_2026/11626",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10906,
+      "name": "Orkhan Thai (2024)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": 1,
+        "zanszilank": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/orkhan_thai_2024/10906",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10933,
+      "name": "Ősi halálmágia (2024)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/osi_halalmagia_2024/10933",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11567,
+      "name": "Ősi praktika (2026)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/osi_praktika_2026/11567",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11799,
+      "name": "Ősmotyogó császár (2026)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/osmotyogo_csaszar_2026/11799",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11413,
+      "name": "Oviraptoroszaurusz",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/oviraptoroszaurusz/11413",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11752,
+      "name": "Ozohrat utolsó csapása",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X-12"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/ozohrat_utolso_csapasa/11752",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11730,
+      "name": "Quwarg szellem (2026)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": 1,
+        "zanszilank": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/quwarg_szellem_2026/11730",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10222,
+      "name": "Rughar (2023)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/rughar_2023/10222",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11100,
+      "name": "Sammo Yuen",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "3-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/sammo_yuen/11100",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11595,
+      "name": "Sarki fény",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "3-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/sarki_feny/11595",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11418,
+      "name": "Sav és jég",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "3-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/sav_es_jeg/11418",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10398,
+      "name": "Smack katonái",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": 1,
+        "zanszilank": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/smack_katonai/10398",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10383,
+      "name": "Száguldó idő (2023)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/szaguldo_ido_2023/10383",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11412,
+      "name": "Szakadék (2025)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "?"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/szakadek_2025/11412",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11006,
+      "name": "Szétbontás",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/szetbontas/11006",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11346,
+      "name": "Szétmart mágia",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/szetmart_magia/11346",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10738,
+      "name": "Sziklaomlás",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/sziklaomlas/10738",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11661,
+      "name": "Szinati templomőr (2026)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "?"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/szinati_templomor_2026/11661",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11173,
+      "name": "Szirén császárnő (2025)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/sziren_csaszarno_2025/11173",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11795,
+      "name": "Sztatikus gólem (2026)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": 1,
+        "zanszilank": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/sztatikus_golem_2026/11795",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11473,
+      "name": "Szúnyogirtás (2025)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "3-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/szunyogirtas_2025/11473",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11151,
+      "name": "T'vanis, az építőmester",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "3-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/tvanis_az_epitomester/11151",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10970,
+      "name": "Teratutlath",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "4-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/teratutlath/10970",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10675,
+      "name": "Térfaló (2024)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/terfalo_2024/10675",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10508,
+      "name": "Termik ektoplazma",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "3-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/termik_ektoplazma/10508",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11050,
+      "name": "Tharr-vágás",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "zanszilank": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/tharr-vagas/11050",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10939,
+      "name": "Tisztitótűz (2024)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/tisztitotuz_2024/10939",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10708,
+      "name": "Togya-ork (2024)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/togya-ork_2024/10708",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10551,
+      "name": "Tolvajlás (2023)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/tolvajlas_2023/10551",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11436,
+      "name": "Topránypolip (2025)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/topranypolip_2025/11436",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10739,
+      "name": "Törpetárna (2024)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "builder": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/torpetarna_2024/10739",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11310,
+      "name": "Tükördémon (2025)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "?"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/tukordemon_2025/11310",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10894,
+      "name": "Tükörpalota",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "builder": "?"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/tukorpalota/10894",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11574,
+      "name": "Tűzbogarak (2026)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/tuzbogarak_2026/11574",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11774,
+      "name": "Txhectl, az őskirálynő",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/txhectl_az_oskiralyno/11774",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11569,
+      "name": "Tyz'verxon reanimátor (2026)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X+1"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/tyzverxon_reanimator_2026/11569",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11042,
+      "name": "Ultranüid",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "4-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/ultranuid/11042",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10211,
+      "name": "Urgod (2023)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/urgod_2023/10211",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 7535,
+      "name": "Varell, ónix istenség",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "zanszilank": "9-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/varell_onix_istenseg/7535",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 10820,
+      "name": "Végső pusztítás (2024)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/vegso_pusztitas_2024/10820",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11352,
+      "name": "Vishera reakciója",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "?"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/vishera_reakcioja/11352",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 12010,
+      "name": "Voidelementál",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X",
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/voidelemental/12010",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11322,
+      "name": "Womath düh",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/womath_duh/11322",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 11387,
+      "name": "Zöld nyálka (2025)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "3-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/zold_nyalka_2025/11387",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": 12056,
+      "name": "Új szabályok",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/uj_szabalyok/12056",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12241,
+      "name": "Avatáridéző",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/avataridezo/12241",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12242,
+      "name": "Mágusiskola, 1. szint (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "builder": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/magusiskola_1_szint_2027/12242",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12243,
+      "name": "Manatompító",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "szk": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/manatompito/12243",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12244,
+      "name": "Orgling disznó (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 3
+      },
+      "source": "https://lapkereso.hkk.hu/lap/orgling_diszno_2027/12244",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12245,
+      "name": "Orgling hős (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/orgling_hos_2027/12245",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12246,
+      "name": "Végső feledés (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/vegso_feledes_2027/12246",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12247,
+      "name": "Feltépett sebek",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/feltepett_sebek/12247",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12248,
+      "name": "Ifjú tolvaj",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/ifju_tolvaj/12248",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12249,
+      "name": "Nuk uzsorája (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/nuk_uzsoraja_2027/12249",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12250,
+      "name": "Pirkitgólem (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "zanszilank": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/pirkitgolem_2027/12250",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12251,
+      "name": "Éhező bestia (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/ehezo_bestia_2027/12251",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12252,
+      "name": "Ómang, a veszedelmes",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/omang_a_veszedelmes/12252",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12253,
+      "name": "Sárkányfióka (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/sarkanyfioka_2027/12253",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12254,
+      "name": "Acélgólem (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/acelgolem_2027/12254",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12255,
+      "name": "Kőgólem (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "zanszilank": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kogolem_2027/12255",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12256,
+      "name": "Mestermágus (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/mestermagus_2027/12256",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12257,
+      "name": "Rughar erszénye (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "szk": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/rughar_erszenye_2027/12257",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12258,
+      "name": "Erősödő motyogás",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/erosodo_motyogas/12258",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12259,
+      "name": "Fagyasztó érintés",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/fagyaszto_erintes/12259",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12260,
+      "name": "Halálzóna",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/halalzona/12260",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12261,
+      "name": "Sorvasztó érintés (2027)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "?"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/sorvaszto_erintes_2027/12261",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12262,
+      "name": "Yeti mágus (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/yeti_magus_2027/12262",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12263,
+      "name": "A béke kezdete",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 3
+      },
+      "source": "https://lapkereso.hkk.hu/lap/a_beke_kezdete/12263",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12264,
+      "name": "Alanori Krónika (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "zanszilank": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/alanori_kronika_2027/12264",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12265,
+      "name": "Lovaggá ütés (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/lovagga_utes_2027/12265",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12266,
+      "name": "Napkirály hálája (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/napkiraly_halaja_2027/12266",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12267,
+      "name": "Ametiszt fókuszkristály (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "zanszilank": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/ametiszt_fokuszkristaly_2027/12267",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12268,
+      "name": "Dharosz apródja (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1,
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/dharosz_aprodja_2027/12268",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12269,
+      "name": "Magmarobbanás (2027)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X+1"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/magmarobbanas_2027/12269",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12270,
+      "name": "Rhatt kisebb bajnoka (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/rhatt_kisebb_bajnoka_2027/12270",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12271,
+      "name": "Vándor, a tündöklő (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 3
+      },
+      "source": "https://lapkereso.hkk.hu/lap/vandor_a_tundoklo_2027/12271",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12272,
+      "name": "Hártyás Lemúr (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/hartyas_lemur_2027/12272",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12273,
+      "name": "Méregfélelem (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/meregfelelem_2027/12273",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12274,
+      "name": "Sárkánykígyó csemete (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/sarkanykigyo_csemete_2027/12274",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12275,
+      "name": "Savszövő",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/savszovo/12275",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12276,
+      "name": "Sheran áldása (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/sheran_aldasa_2027/12276",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12277,
+      "name": "Ezüstgólem (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "zanszilank": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/ezustgolem_2027/12277",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12278,
+      "name": "Háborús vészhelyzet",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/haborus_veszhelyzet/12278",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12279,
+      "name": "Manabomba",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "szk": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/manabomba/12279",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12280,
+      "name": "Szerencsegaras",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "szk": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/szerencsegaras/12280",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12281,
+      "name": "A megváltás ideje (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/a_megvaltas_ideje_2027/12281",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12282,
+      "name": "Szupermorf",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/szupermorf/12282",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12283,
+      "name": "A torzak hercege (2027)",
+      "variableCost": false,
+      "noCost": true,
+      "source": "https://lapkereso.hkk.hu/lap/a_torzak_hercege_2027/12283",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12284,
+      "name": "Átkozott követő",
+      "variableCost": false,
+      "noCost": true,
+      "source": "https://lapkereso.hkk.hu/lap/atkozott_koveto/12284",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12285,
+      "name": "Legendás pegazus (2027)",
+      "variableCost": false,
+      "noCost": true,
+      "source": "https://lapkereso.hkk.hu/lap/legendas_pegazus_2027/12285",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12286,
+      "name": "Phukhi (2027)",
+      "variableCost": false,
+      "noCost": true,
+      "source": "https://lapkereso.hkk.hu/lap/phukhi_2027/12286",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12287,
+      "name": "Valsirah, a tündöklő (2027)",
+      "variableCost": false,
+      "noCost": true,
+      "source": "https://lapkereso.hkk.hu/lap/valsirah_a_tundoklo_2027/12287",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12288,
+      "name": "Zu'lit familiárisa (2027)",
+      "variableCost": false,
+      "noCost": true,
+      "source": "https://lapkereso.hkk.hu/lap/zulit_familiarisa_2027/12288",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12289,
+      "name": "Bufa lovagnője (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2,
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/bufa_lovagnoje_2027/12289",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12290,
+      "name": "Perta pegazusa",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 3
+      },
+      "source": "https://lapkereso.hkk.hu/lap/perta_pegazusa/12290",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12291,
+      "name": "Az Éjtorony mágusa (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/az_ejtorony_magusa_2027/12291",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12292,
+      "name": "Chara-din káoszlovagja (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2,
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/chara-din_kaoszlovagja_2027/12292",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12293,
+      "name": "Dúvad (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/duvad_2027/12293",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12294,
+      "name": "Orgling bűzpermetező (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/orgling_buzpermetezo_2027/12294",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12295,
+      "name": "Orgling mágus (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/orgling_magus_2027/12295",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12296,
+      "name": "Bíborfül (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/biborful_2027/12296",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12297,
+      "name": "Dornodon lovagnője (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2,
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/dornodon_lovagnoje_2027/12297",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12298,
+      "name": "Varkaudar vajákos (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/varkaudar_vajakos_2027/12298",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12299,
+      "name": "Diána (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 3
+      },
+      "source": "https://lapkereso.hkk.hu/lap/diana_2027/12299",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12300,
+      "name": "Elenios lovagnője (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2,
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/elenios_lovagnoje_2027/12300",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12301,
+      "name": "Elmefacsarás (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 3
+      },
+      "source": "https://lapkereso.hkk.hu/lap/elmefacsaras_2027/12301",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12302,
+      "name": "Izmos manó (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/izmos_mano_2027/12302",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12303,
+      "name": "Tudati kohézió (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/tudati_kohezio_2027/12303",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12304,
+      "name": "Enkala laboratóriuma (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "zanszilank": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/enkala_laboratoriuma_2027/12304",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12305,
+      "name": "Fairlight állovagja (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2,
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/fairlight_allovagja_2027/12305",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12306,
+      "name": "Lohd Haven góleme",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 4
+      },
+      "source": "https://lapkereso.hkk.hu/lap/lohd_haven_goleme/12306",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12307,
+      "name": "Lohd Haven kockája",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/lohd_haven_kockaja/12307",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12308,
+      "name": "Borzalmasan motyogó (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2,
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/borzalmasan_motyogo_2027/12308",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12309,
+      "name": "Élőholt tigris (2027)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": 1,
+        "zanszilank": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/eloholt_tigris_2027/12309",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12310,
+      "name": "Hullarobbanás",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2,
+        "zanszilank": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/hullarobbanas/12310",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12311,
+      "name": "Leah halállovagja (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2,
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/leah_halallovagja_2027/12311",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12312,
+      "name": "Végső rothadás",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/vegso_rothadas/12312",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12313,
+      "name": "Jégmester",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 3
+      },
+      "source": "https://lapkereso.hkk.hu/lap/jegmester/12313",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12314,
+      "name": "Krónikaőr (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kronikaor_2027/12314",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12315,
+      "name": "Mágikus fagyasztás",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/magikus_fagyasztas/12315",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12316,
+      "name": "Raia kereszteslovagja (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2,
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/raia_kereszteslovagja_2027/12316",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12317,
+      "name": "Raia szent lovagja (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/raia_szent_lovagja_2027/12317",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12318,
+      "name": "Zarándok (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/zarandok_2027/12318",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12319,
+      "name": "Achát fókuszkristály (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "szk": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/achat_fokuszkristaly_2027/12319",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12320,
+      "name": "Berill fókuszkristály (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "szk": 1,
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/berill_fokuszkristaly_2027/12320",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12321,
+      "name": "Blokkoló tigris (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 3
+      },
+      "source": "https://lapkereso.hkk.hu/lap/blokkolo_tigris_2027/12321",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12322,
+      "name": "Rhatt nagyobb bajnoka (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 4
+      },
+      "source": "https://lapkereso.hkk.hu/lap/rhatt_nagyobb_bajnoka_2027/12322",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12323,
+      "name": "Smaragd fókuszkristály (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "szk": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/smaragd_fokuszkristaly_2027/12323",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12324,
+      "name": "Fekete áspis",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/fekete_aspis/12324",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12325,
+      "name": "Ifjú sárkánykígyó (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/ifju_sarkanykigyo_2027/12325",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12326,
+      "name": "Királykobra",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kiralykobra/12326",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12327,
+      "name": "Quwarg méreg (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/quwarg_mereg_2027/12327",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12328,
+      "name": "Sheran békelovagja (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2,
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/sheran_bekelovagja_2027/12328",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12329,
+      "name": "Bátor manó (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 3
+      },
+      "source": "https://lapkereso.hkk.hu/lap/bator_mano_2027/12329",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12330,
+      "name": "Fejvadász (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2,
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/fejvadasz_2027/12330",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12331,
+      "name": "Goblin kristály",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "szk": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/goblin_kristaly/12331",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12332,
+      "name": "Kalimász (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kalimasz_2027/12332",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12333,
+      "name": "Tharr harcos lovagja (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2,
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/tharr_harcos_lovagja_2027/12333",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12334,
+      "name": "Perta, a pegazusmesternő",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 3
+      },
+      "source": "https://lapkereso.hkk.hu/lap/perta_a_pegazusmesterno/12334",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12335,
+      "name": "Bazmaon oltára",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "builder": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/bazmaon_oltara/12335",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12336,
+      "name": "Karimon átka",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X+2"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/karimon_atka/12336",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12337,
+      "name": "Martian tanítványa (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1,
+        "zanszilank": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/martian_tanitvanya_2027/12337",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12338,
+      "name": "Móleon (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/moleon_2027/12338",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12339,
+      "name": "Tók, az orgling legenda (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/tok_az_orgling_legenda_2027/12339",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12340,
+      "name": "Tönhe, a füstgólem (2027)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/tonhe_a_fustgolem_2027/12340",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12341,
+      "name": "Varkaudar pusztító (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/varkaudar_pusztito_2027/12341",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12342,
+      "name": "Varkaudar törzsfőnök",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 3
+      },
+      "source": "https://lapkereso.hkk.hu/lap/varkaudar_torzsfonok/12342",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12343,
+      "name": "A mytokronitok átka (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 3
+      },
+      "source": "https://lapkereso.hkk.hu/lap/a_mytokronitok_atka_2027/12343",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12344,
+      "name": "Antimágikus kastély",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "builder": 1,
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/antimagikus_kastely/12344",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12345,
+      "name": "Gormathion, a pokol lángja (2027)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "5-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/gormathion_a_pokol_langja_2027/12345",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12346,
+      "name": "Királyi orgyilkos (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kiralyi_orgyilkos_2027/12346",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12347,
+      "name": "Landragór",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 3
+      },
+      "source": "https://lapkereso.hkk.hu/lap/landragor/12347",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12348,
+      "name": "Lélekenergia kinyerése (2027)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X+1"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/lelekenergia_kinyerese_2027/12348",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12349,
+      "name": "Quwarg lávahajító",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/quwarg_lavahajito/12349",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12350,
+      "name": "Tirranda (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/tirranda_2027/12350",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12351,
+      "name": "Főnix születik (2027)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/fonix_szuletik_2027/12351",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12352,
+      "name": "Főnix tűzreinkarnátor (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/fonix_tuzreinkarnator_2027/12352",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12353,
+      "name": "Fürge manó (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/furge_mano_2027/12353",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12354,
+      "name": "Mentát familiárisa (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 3,
+        "nekron": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/mentat_familiarisa_2027/12354",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12355,
+      "name": "Sárkányfőnix (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1,
+        "zanszilank": 1,
+        "nekron": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/sarkanyfonix_2027/12355",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12356,
+      "name": "Szilmill bűbájmester (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/szilmill_bubajmester_2027/12356",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12357,
+      "name": "Tarka láng",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "4-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/tarka_lang/12357",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12358,
+      "name": "Varn Banett királynő (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/varn_banett_kiralyno_2027/12358",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12359,
+      "name": "Aranymetszés (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/aranymetszes_2027/12359",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12360,
+      "name": "Azbesztsörényű pegazus (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/azbesztsorenyu_pegazus_2027/12360",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12361,
+      "name": "Ekn'koglu csöppség",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/eknkoglu_csoppseg/12361",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12362,
+      "name": "Elemi Argon (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/elemi_argon_2027/12362",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12363,
+      "name": "Manaszonda (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 3,
+        "nekron": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/manaszonda_2027/12363",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12364,
+      "name": "Zu'lit apró mozdulata",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X+2"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/zulit_apro_mozdulata/12364",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12365,
+      "name": "A felejtés harcosa (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/a_felejtes_harcosa_2027/12365",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12366,
+      "name": "A vámpírok bálja (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/a_vampirok_balja_2027/12366",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12367,
+      "name": "Bundás yeti (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/bundas_yeti_2027/12367",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12368,
+      "name": "Motyogó jós",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/motyogo_jos/12368",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12369,
+      "name": "Motyogó kínzómester (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/motyogo_kinzomester_2027/12369",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12370,
+      "name": "Re'vah sugárduzzasztó (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2,
+        "nekron": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/revah_sugarduzzaszto_2027/12370",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12371,
+      "name": "Védelmező motyogó (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/vedelmezo_motyogo_2027/12371",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12372,
+      "name": "Yeti nagymogul (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/yeti_nagymogul_2027/12372",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12373,
+      "name": "Borax király (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/borax_kiraly_2027/12373",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12374,
+      "name": "Borax krónikása",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/borax_kronikasa/12374",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12375,
+      "name": "Fenrir, az őrző",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/fenrir_az_orzo/12375",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12376,
+      "name": "Hajron",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/hajron/12376",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12377,
+      "name": "Lovagi becsület",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/lovagi_becsulet/12377",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12378,
+      "name": "Thu'zad fortélya",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X+1"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/thuzad_fortelya/12378",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12379,
+      "name": "Akvamarin fókuszkristály (2027)",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "szk": "2-X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/akvamarin_fokuszkristaly_2027/12379",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12380,
+      "name": "Anna, a tisztás védelmezője",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/anna_a_tisztas_vedelmezoje/12380",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12381,
+      "name": "Balladák könyve (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "szk": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/balladak_konyve_2027/12381",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12382,
+      "name": "Citrin fókuszkristály (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "szk": 1,
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/citrin_fokuszkristaly_2027/12382",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12383,
+      "name": "Kristályőr (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "zanszilank": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kristalyor_2027/12383",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12384,
+      "name": "Maedhros kedvence (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/maedhros_kedvence_2027/12384",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12385,
+      "name": "Obszidián fókuszkristály (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "szk": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/obszidian_fokuszkristaly_2027/12385",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12386,
+      "name": "Pólusváltás",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/polusvaltas/12386",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12387,
+      "name": "Beloran (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/beloran_2027/12387",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12388,
+      "name": "Jana, a kertész",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/jana_a_kertesz/12388",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12389,
+      "name": "Kifejlett sárkánykígyó (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 4
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kifejlett_sarkanykigyo_2027/12389",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12390,
+      "name": "Kockázat nélkül nincs győzelem",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 3
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kockazat_nelkul_nincs_gyozelem/12390",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12391,
+      "name": "Nyálkás savcsóva",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/nyalkas_savcsova/12391",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12392,
+      "name": "Speciális védelem (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/specialis_vedelem_2027/12392",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12393,
+      "name": "A butaság terjedése (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/a_butasag_terjedese_2027/12393",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12394,
+      "name": "Agyagformálás",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/agyagformalas/12394",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12395,
+      "name": "Antimágikus goblin (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/antimagikus_goblin_2027/12395",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12396,
+      "name": "Daes Mo'ran (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 3
+      },
+      "source": "https://lapkereso.hkk.hu/lap/daes_moran_2027/12396",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12397,
+      "name": "Dobótőrgyár",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "builder": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/dobotorgyar/12397",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12398,
+      "name": "Kincskereső goblin (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kincskereso_goblin_2027/12398",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12399,
+      "name": "Sziturena (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/sziturena_2027/12399",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12400,
+      "name": "Viaszgólem (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/viaszgolem_2027/12400",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12522,
+      "name": "Az angyal hívása",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 4
+      },
+      "source": "https://lapkereso.hkk.hu/lap/az_angyal_hivasa/12522",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12523,
+      "name": "Mutáns teknős",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/mutans_teknos/12523",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12524,
+      "name": "Temetőtündér",
+      "variableCost": true,
+      "noCost": false,
+      "cost": {
+        "mana": "X"
+      },
+      "source": "https://lapkereso.hkk.hu/lap/temetotunder/12524",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12525,
+      "name": "Libertani portál",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "zanszilank": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/libertani_portal/12525",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12526,
+      "name": "Fegyvertárs",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/fegyvertars/12526",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12527,
+      "name": "Termik vámpír",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/termik_vampir/12527",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12533,
+      "name": "Morf talizmán (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "szk": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/morf_talizman_2027/12533",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12534,
+      "name": "A köd gyermeke (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/a_kod_gyermeke_2027/12534",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12540,
+      "name": "Sorscsavar",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/sorscsavar/12540",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12542,
+      "name": "Enciklopedia Fantasia (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "zanszilank": 5
+      },
+      "source": "https://lapkereso.hkk.hu/lap/enciklopedia_fantasia_2027/12542",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12543,
+      "name": "Első vérig",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 4
+      },
+      "source": "https://lapkereso.hkk.hu/lap/elso_verig/12543",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 1922,
+      "name": "Fekete özvegy (új)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "nekron": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/fekete_ozvegy_uj/1922",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 4154,
+      "name": "Chara-din fattya (új)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/chara-din_fattya_uj/4154",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 6366,
+      "name": "Rambó bogár (új)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/rambo_bogar_uj/6366",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 6578,
+      "name": "Moa torpedó (új)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "szk": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/moa_torpedo_uj/6578",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 6582,
+      "name": "Kisebb angyal (új)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kisebb_angyal_uj/6582",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 6596,
+      "name": "Nekromanta csontváz (új)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/nekromanta_csontvaz_uj/6596",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 6604,
+      "name": "Dobótőr (új)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "nekron": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/dobotor_uj/6604",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 6776,
+      "name": "Spóra (új)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "nekron": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/spora_uj/6776",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 6820,
+      "name": "Haldokló quwarg",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/haldoklo_quwarg/6820",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 6840,
+      "name": "A köd gyermeke",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/a_kod_gyermeke/6840",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 6852,
+      "name": "Mhorg",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/mhorg/6852",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 6932,
+      "name": "Kismassza (új)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kismassza_uj/6932",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 7089,
+      "name": "Főnix fióka",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1,
+        "nekron": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/fonix_fioka/7089",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 7352,
+      "name": "Animált csontváz",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "nekron": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/animalt_csontvaz/7352",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 7364,
+      "name": "Dobótőr (új)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "nekron": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/dobotor_uj/7364",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 7375,
+      "name": "Ganüid ifjonc (új)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/ganuid_ifjonc_uj/7375",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 7597,
+      "name": "Dobótőr(alfa)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "szk": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/dobotoralfa/7597",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 7637,
+      "name": "Gólem szilánk",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/golem_szilank/7637",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 7644,
+      "name": "Motyogó kölyök",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/motyogo_kolyok/7644",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 7650,
+      "name": "Szellemszolga (2019)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/szellemszolga_2019/7650",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 7654,
+      "name": "Nyomorult quwarg (2019)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/nyomorult_quwarg_2019/7654",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 7657,
+      "name": "Orgling kártevő (2019)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/orgling_kartevo_2019/7657",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 7665,
+      "name": "Rambó bogár (új)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/rambo_bogar_uj/7665",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 7883,
+      "name": "Elektrogömb",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/elektrogomb/7883",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 7901,
+      "name": "Főnix fióka (új)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1,
+        "nekron": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/fonix_fioka_uj/7901",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 7906,
+      "name": "Wyvern",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/wyvern/7906",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 8066,
+      "name": "Xenó parazita",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/xeno_parazita/8066",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 8326,
+      "name": "Ork harcos (10.)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/ork_harcos_10/8326",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 8531,
+      "name": "Ganüid ifjonc (2018)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/ganuid_ifjonc_2018/8531",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 8548,
+      "name": "Chara-din fattya (2018)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/chara-din_fattya_2018/8548",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 8562,
+      "name": "Csatornapatkány",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/csatornapatkany/8562",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 8568,
+      "name": "Csattogó krabber (új)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/csattogo_krabber_uj/8568",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 8950,
+      "name": "Burástyakölyök (új)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/burastyakolyok_uj/8950",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 9146,
+      "name": "Főnix fióka (2020)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1,
+        "nekron": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/fonix_fioka_2020/9146",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 9150,
+      "name": "Haldokló quwarg (2020)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/haldoklo_quwarg_2020/9150",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 9156,
+      "name": "Motyogó kölyök (2020)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/motyogo_kolyok_2020/9156",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 9164,
+      "name": "Orgling kártevő (2020)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/orgling_kartevo_2020/9164",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 9173,
+      "name": "Szellemszolga (2020)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/szellemszolga_2020/9173",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 9180,
+      "name": "Nyomorult quwarg (2020)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/nyomorult_quwarg_2020/9180",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 9187,
+      "name": "Dobótőr (2020)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "szk": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/dobotor_2020/9187",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 9192,
+      "name": "Elektrogömb (2020)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/elektrogomb_2020/9192",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 9200,
+      "name": "Nekromanta csontváz (2020)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/nekromanta_csontvaz_2020/9200",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 9436,
+      "name": "Kerubocska",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kerubocska/9436",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 9746,
+      "name": "Szellemszolga (2020NB)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/szellemszolga_2020nb/9746",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 9773,
+      "name": "Kisebb angyal (2021)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kisebb_angyal_2021/9773",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 9774,
+      "name": "Energiafaló",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "nekron": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/energiafalo/9774",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 10719,
+      "name": "Jégcsap",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "nekron": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/jegcsap/10719",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 11504,
+      "name": "Csattogó krabber (2025)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/csattogo_krabber_2025/11504",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 11505,
+      "name": "Fekete özvegy (2025)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "nekron": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/fekete_ozvegy_2025/11505",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 11506,
+      "name": "Apró bűbáj",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/apro_bubaj/11506",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 11507,
+      "name": "Nekromanta csontváz (2025)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/nekromanta_csontvaz_2025/11507",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 11508,
+      "name": "Kerubocska (2025)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kerubocska_2025/11508",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 11509,
+      "name": "Torpor",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "szk": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/torpor/11509",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 11510,
+      "name": "Haldokló quwarg (2025)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 0
+      },
+      "source": "https://lapkereso.hkk.hu/lap/haldoklo_quwarg_2025/11510",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 11511,
+      "name": "Tókenfaló",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/tokenfalo/11511",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 11512,
+      "name": "Kisebb angyal (2025)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/kisebb_angyal_2025/11512",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 11513,
+      "name": "Gólem szilánk (2025)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/golem_szilank_2025/11513",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 11514,
+      "name": "Rhatt ereklyéje",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "szk": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/rhatt_ereklyeje/11514",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 11515,
+      "name": "Dobótőr (2025)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "nekron": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/dobotor_2025/11515",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12036,
+      "name": "Mokány törpe",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/mokany_torpe/12036",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 10123,
+      "name": "Szerepcsere (2022)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2,
+        "zanszilank": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/szerepcsere_2022/10123",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 6983,
+      "name": "Életenergia (új)",
+      "variableCost": false,
+      "noCost": true,
+      "source": "https://lapkereso.hkk.hu/lap/eletenergia_uj/6983",
+      "reviewedAt": "2026-11-26"
+    },
+    {
+      "id": 12509,
+      "name": "Őrült Szajonn (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/orult_szajonn_2027/12509",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "id": 12510,
+      "name": "Destabilizáló morf",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/destabilizalo_morf/12510",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "id": 12511,
+      "name": "Elenios csodája (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/elenios_csodaja_2027/12511",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "id": 12515,
+      "name": "Manaszövő (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 2
+      },
+      "source": "https://lapkereso.hkk.hu/lap/manaszovo_2027/12515",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "id": 12516,
+      "name": "Gyémánt fókuszkristály (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "szk": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/gyemant_fokuszkristaly_2027/12516",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "id": 12517,
+      "name": "Van másik",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/van_masik/12517",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "id": 12518,
+      "name": "Armageddon (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 5
+      },
+      "source": "https://lapkereso.hkk.hu/lap/armageddon_2027/12518",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "id": 12519,
+      "name": "Határozott tagadás (2027)",
+      "variableCost": false,
+      "noCost": false,
+      "cost": {
+        "mana": 1,
+        "zanszilank": 1
+      },
+      "source": "https://lapkereso.hkk.hu/lap/hatarozott_tagadas_2027/12519",
+      "reviewedAt": "2026-12-10"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-10"
 }

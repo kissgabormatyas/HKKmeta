@@ -157220,6 +157220,64 @@
     "flags": []
   },
   {
+    "ID": 12516,
+    "name": "Gyémánt fókuszkristály (2027)",
+    "text": "(P): célpont lap a Semmibe kerül, vagy egy célpont sebződik 4-et, vagy ellenfeled következő lapjának költsége +1_VP. Áramlás: kapsz 3 _*-t.",
+    "link": "gyemant_fokuszkristaly_2027",
+    "type": [
+      "Tárgy",
+      "fókuszkristály"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      132
+    ],
+    "flags": []
+  },
+  {
+    "ID": 12515,
+    "name": "Manaszövő (2027)",
+    "text": "1-es mérgezés. Kijátszásakor rakj 2 méregjelzőt célpont lényre! (S), vegyél le 2 jelzőt lapokról: kapsz 1_VP-t és húzz 1 lapot!",
+    "link": "manaszovo_2027",
+    "type": [
+      "Szörny",
+      "pók",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Sheran",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      132
+    ],
+    "flags": []
+  },
+  {
+    "ID": 12511,
+    "name": "Elenios csodája (2027)",
+    "text": "Kijátszásakor húzz 1 lapot! Minden köröd végén húzz 1 lapot! (K): egy célpont sebződik annyit, ahány varázslat van a gyűjtődben, de max. 4-et.",
+    "link": "elenios_csodaja_2027",
+    "type": [
+      "Bűbáj",
+      "ősmágia"
+    ],
+    "color": [
+      "Elenios",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      132
+    ],
+    "flags": []
+  },
+  {
     "ID": 12054,
     "name": "Motyogó bajnok",
     "text": "X ahány _etnikum-e van (max. 4). Kijátszásakor: max. 2 célpont lapot a Semmibe küldhetsz. Amennyit egy motyogód sebez az ellenfélen, annyi lapot a paklija tetejéről a Semmibe kell dobnia.",
@@ -230173,9 +230231,9 @@
   },
   {
     "ID": 9640,
-    "name": "Alanella, az ellenálhatatlan",
+    "name": "Alanella, az ellenállhatatlan",
     "text": "Kedvelt lap: szirén. (S): a következő sziréned 1_VP-vel olcsóbb lesz (de nem mehet így 1_VP alá). (J), ha ellenfeled legalább 2 permanense gazdát cserélt a játék során: keress ki egy szirént a paklidból!",
-    "link": "alanella_az_ellenalhatatlan",
+    "link": "alanella_az_ellenallhatatlan",
     "type": [
       "Követő",
       "epikus"
@@ -248997,6 +249055,25 @@
       "reakció",
       "sebzés"
     ]
+  },
+  {
+    "ID": 12517,
+    "name": "Van másik",
+    "text": "Nem lehet rá reagálni és költségét módosítani. Keress elő egy olyan lapot, amit ellenfeled e körben megakadályozott, vagy forrással gyűjtőbe küldött. Ezt a lapot kör végéig kijátszhatod 1-gyel olcsóbban, de költsége nem mehet így 1 alá.",
+    "link": "van_masik",
+    "type": [
+      "Azonnali",
+      "-"
+    ],
+    "color": [
+      "Fairlight",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      229
+    ],
+    "flags": []
   },
   {
     "ID": 11489,
@@ -273942,7 +274019,7 @@
   {
     "ID": 11408,
     "name": "Termik nekromanta",
-    "text": "Nem működnek a kijátszáskori képességek. (K): kapsz egy olyan színű tókent, amilyen színű lap van játékban (de ha van már aktív Animált csontvázad, és azt kérsz, passzívan kapod).",
+    "text": "Nem működnek a kijátszáskori képességek. (K): kapsz egy olyan színű tókent (leah tóken, rhatt tóken), amilyen színű lap van játékban (de ha van már aktív Animált csontvázad, és azt kérsz, passzívan kapod).",
     "link": "termik_nekromanta",
     "type": [
       "Szörny",
@@ -278573,6 +278650,52 @@
     "flags": [
       "sebzés",
       "dobatás"
+    ]
+  },
+  {
+    "ID": 12519,
+    "name": "Határozott tagadás (2027)",
+    "text": "Megakadályoz egy lapot. Ellenfeled a kör végéig csak azonnalit játszhat ki.",
+    "link": "hatarozott_tagadas_2027",
+    "type": [
+      "Azonnali",
+      "reakció",
+      "védekezés",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Elenios",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      257
+    ],
+    "flags": [
+      "reakció"
+    ]
+  },
+  {
+    "ID": 12518,
+    "name": "Armageddon (2027)",
+    "text": "Nevezz meg egy laptípust, ellenfeled minden ilyen lapja a játékból és a kezéből a Semmibe kerül, és gyógyulsz 10-et! Áramlás: célpont lény a gyűjtőbe kerül.",
+    "link": "armageddon_2027",
+    "type": [
+      "Általános",
+      "reakció drágítás",
+      "életkioltó"
+    ],
+    "color": [
+      "Chara-din",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      257
+    ],
+    "flags": [
+      "leszedés",
+      "gyógyulás"
     ]
   },
   {
@@ -286638,6 +286761,29 @@
     ]
   },
   {
+    "ID": 12060,
+    "name": "Az élet teremtése (2026)",
+    "text": "Ha költsége 0_VP, kapsz egy semleges jellemű tókent. Ha 1 _*, keress ki egy lényt vagy tárgyat a paklidból, és ha Tharr lényt kerestél, kör végén kapsz 1 _*-t.",
+    "link": "az_elet_teremtese_2026",
+    "type": [
+      "Általános",
+      "-"
+    ],
+    "color": [
+      "Tharr",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      264
+    ],
+    "flags": [
+      "keresés",
+      "erőforrás",
+      "token"
+    ]
+  },
+  {
     "ID": 12059,
     "name": "Futótűz (2026)",
     "text": "(J): egy célpont sebződik 2-t. Áldozd fel: húzz 1 lapot, vagy egy célpont sebződik 3-at. Jelenés: egy célpont sebződik 2-t",
@@ -286657,6 +286803,28 @@
     "flags": [
       "húzás",
       "sebzés"
+    ]
+  },
+  {
+    "ID": 12056,
+    "name": "Új szabályok",
+    "text": "Kompenzáció: 1_VP és ellenfeled szabálylapja és követője a következő kör végéig nem működik. Ellenfeled összes szabálylapját és követőjét kikapcsolod, vagy egy sajátodból kapsz még egyet, ÉS kör végén húzz 1 lapot!",
+    "link": "uj_szabalyok",
+    "type": [
+      "Általános",
+      "ősmágia"
+    ],
+    "color": [
+      "Színtelen",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      276,
+      264
+    ],
+    "flags": [
+      "húzás"
     ]
   },
   {
@@ -290031,7 +290199,11 @@
     "editions": [
       262
     ],
-    "flags": []
+    "flags": [
+      "reakció",
+      "visszavétel",
+      "token"
+    ]
   },
   {
     "ID": 12045,
@@ -290050,7 +290222,9 @@
     "editions": [
       262
     ],
-    "flags": []
+    "flags": [
+      "leszedés"
+    ]
   },
   {
     "ID": 12044,
@@ -290070,7 +290244,11 @@
     "editions": [
       262
     ],
-    "flags": []
+    "flags": [
+      "húzás",
+      "erőforrás",
+      "semmizés"
+    ]
   },
   {
     "ID": 12037,
@@ -290089,7 +290267,10 @@
     "editions": [
       262
     ],
-    "flags": []
+    "flags": [
+      "leszedés",
+      "dobatás"
+    ]
   },
   {
     "ID": 12036,
@@ -290108,9 +290289,13 @@
     ],
     "commonness": "rare",
     "editions": [
-      262
+      262,
+      276
     ],
-    "flags": []
+    "flags": [
+      "sebzés",
+      "token"
+    ]
   },
   {
     "ID": 12035,
@@ -290129,7 +290314,9 @@
     "editions": [
       262
     ],
-    "flags": []
+    "flags": [
+      "keresés"
+    ]
   },
   {
     "ID": 12034,
@@ -290148,7 +290335,9 @@
     "editions": [
       262
     ],
-    "flags": []
+    "flags": [
+      "token"
+    ]
   },
   {
     "ID": 12033,
@@ -290186,7 +290375,9 @@
     "editions": [
       262
     ],
-    "flags": []
+    "flags": [
+      "leszedés"
+    ]
   },
   {
     "ID": 12031,
@@ -290206,7 +290397,10 @@
     "editions": [
       262
     ],
-    "flags": []
+    "flags": [
+      "erőforrás",
+      "sebzés"
+    ]
   },
   {
     "ID": 12030,
@@ -290226,7 +290420,11 @@
     "editions": [
       262
     ],
-    "flags": []
+    "flags": [
+      "húzás",
+      "erőforrás",
+      "gyógyulás"
+    ]
   },
   {
     "ID": 12029,
@@ -290246,7 +290444,10 @@
     "editions": [
       262
     ],
-    "flags": []
+    "flags": [
+      "húzás",
+      "sebzés"
+    ]
   },
   {
     "ID": 12028,
@@ -290266,7 +290467,10 @@
     "editions": [
       262
     ],
-    "flags": []
+    "flags": [
+      "sebzés",
+      "gyógyulás"
+    ]
   },
   {
     "ID": 12027,
@@ -290286,7 +290490,10 @@
     "editions": [
       262
     ],
-    "flags": []
+    "flags": [
+      "sebzés",
+      "semmizés"
+    ]
   },
   {
     "ID": 12026,
@@ -290306,7 +290513,10 @@
     "editions": [
       262
     ],
-    "flags": []
+    "flags": [
+      "leszedés",
+      "sebzés"
+    ]
   },
   {
     "ID": 12043,
@@ -292103,5 +292313,4091 @@
       265
     ],
     "flags": []
+  },
+  {
+    "ID": 12534,
+    "name": "A köd gyermeke (2027)",
+    "text": "Áldozd fel: a következő _köd lapod 1_VP-vel olcsóbb (min. 1_VP). (S), 1_VP: vedd vissza a gyűjtődből (körönként egyet vehetsz vissza).",
+    "link": "a_kod_gyermeke_2027",
+    "type": [
+      "Szörny",
+      "köd",
+      "repül"
+    ],
+    "color": [
+      "Színtelen",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      276,
+      266
+    ],
+    "flags": [
+      "erőforrás",
+      "token"
+    ]
+  },
+  {
+    "ID": 12533,
+    "name": "Morf talizmán (2027)",
+    "text": "Nevezz meg egy altípust (kivéve reakció), minden ilyen lapod költsége 1_VP-vel olcsóbb (de nem mehet így 1_VP alá). Ha ellenfeled a játék elején kikapcsolta a követődet vagy szabálylapodat, nem lehet rá reagálni, és kijátszáskor húzz 1 lapot!",
+    "link": "morf_talizman_2027",
+    "type": [
+      "Tárgy",
+      "ősmágia"
+    ],
+    "color": [
+      "Színtelen",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      276,
+      266
+    ],
+    "flags": []
+  },
+  {
+    "ID": 12527,
+    "name": "Termik vámpír",
+    "text": "A kijátszáskori képességek nem működnek. (K), [1]: nézd meg ellenfeled kezét! (J): nevezz meg egy lapot, az összes ilyet ellenfeled a kezéből, paklijából, gyűjtőjéből a Semmibe rakja, a meccs végén kirakja a kiegészítő pakliba, és amíg ellened játszik, nem rakhatja őket vissza. Jelenés, 2_VP: létrejön a (J) képesség.",
+    "link": "termik_vampir",
+    "type": [
+      "Szörny",
+      "vámpír",
+      "termik",
+      "élőholt",
+      "ősmágia",
+      "repül"
+    ],
+    "color": [
+      "Rhatt",
+      "Leah"
+    ],
+    "commonness": "rare",
+    "editions": [
+      276,
+      266
+    ],
+    "flags": [
+      "dobatás"
+    ]
+  },
+  {
+    "ID": 12526,
+    "name": "Fegyvertárs",
+    "text": "Keress elő 2 különböző, max. 2-es költségű kalandozót! Ha a keresett lapok egyike Hajron vagy Jana, a kertész, akkor annak költsége kör végéig 1_VP.",
+    "link": "fegyvertars",
+    "type": [
+      "Általános",
+      "ősmágia",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Raia",
+      "Sheran"
+    ],
+    "commonness": "rare",
+    "editions": [
+      276,
+      266
+    ],
+    "flags": [
+      "keresés"
+    ]
+  },
+  {
+    "ID": 12525,
+    "name": "Libertani portál",
+    "text": "Blokkolás: 2. Kompenzáció és halálsikoly: egy célpont sebződik vagy gyógyul 3-at. (J2), (S), [1] nekron: kapsz 1 tókent, vagy egy célpont sebződik vagy gyógyul 3-at. Áldozd fel, 1_VP: célpont lap a Semmibe kerül.",
+    "link": "libertani_portal",
+    "type": [
+      "Építmény",
+      "repül"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      276,
+      266
+    ],
+    "flags": [
+      "leszedés",
+      "sebzés",
+      "gyógyulás",
+      "token"
+    ]
+  },
+  {
+    "ID": 12524,
+    "name": "Temetőtündér",
+    "text": "Kijátszásakor dobj X lapot a paklid tetejéről a gyűjtőbe ( X min.1, max. 3.)! (S), feltámad.  (J), semmizz ki a gyűjtődből 3 lapot: aktivizálódik. (P), áldozd fel: keress elő egy lényt aminek legalább 2 altípusa van, vagy nincs neki!",
+    "link": "temetotunder",
+    "type": [
+      "Szörny",
+      "kísértet",
+      "élőholt"
+    ],
+    "color": [
+      "Elenios",
+      "Leah"
+    ],
+    "commonness": "rare",
+    "editions": [
+      276,
+      266
+    ],
+    "flags": [
+      "keresés"
+    ]
+  },
+  {
+    "ID": 12523,
+    "name": "Mutáns teknős",
+    "text": "Anti-mágiának nem dobhatsz lapot. Anti-mágia: 1. (K), ha valaki kijátszik egy anti-mágiával rendelkező lapot, vagy ha megkevernek egy paklit, rakj a Mutáns teknősre 1 izomjelzőt!",
+    "link": "mutans_teknos",
+    "type": [
+      "Szörny",
+      "mutáns",
+      "teknős"
+    ],
+    "color": [
+      "Chara-din",
+      "Sheran"
+    ],
+    "commonness": "rare",
+    "editions": [
+      276,
+      266
+    ],
+    "flags": [
+      "húzás",
+      "dobatás"
+    ]
+  },
+  {
+    "ID": 12522,
+    "name": "Az angyal hívása",
+    "text": "Költségéből 2_VP-t helyettesíthetsz egy lapod Semmibe dobásával. Ha kijátszása után nincs lap a kezedben, nem lehet rá reagálni. Keress ki egy max. 4-es fix költségű lényt a paklidból és tedd a játékba! Új Nemzedéken max. 3-ast kereshetsz, és kijátszáskori képessége nem jön létre.",
+    "link": "az_angyal_hivasa",
+    "type": [
+      "Általános",
+      "-"
+    ],
+    "color": [
+      "Raia",
+      "Fairlight"
+    ],
+    "commonness": "rare",
+    "editions": [
+      276,
+      266
+    ],
+    "flags": [
+      "keresés"
+    ]
+  },
+  {
+    "ID": 12242,
+    "name": "Mágusiskola, 1. szint (2027)",
+    "text": "(S): kapsz 1_VP-t (csak a 2. körtől) vagy gyógyulsz 3-at.",
+    "link": "magusiskola_1_szint_2027",
+    "type": [
+      "Építmény",
+      "ősmágia",
+      "repül"
+    ],
+    "color": [
+      "Színtelen",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268,
+      276,
+      266
+    ],
+    "flags": [
+      "erőforrás"
+    ]
+  },
+  {
+    "ID": 12543,
+    "name": "Első vérig",
+    "text": "Kijátszásakor húzz 2 lapot, és a köröd véget ér. Ha egy játékos megsebzi ellenfelét, azonnal megnyerte a játékot.  Áramás (az ellenfél körében is áramolhatod): 2_VP és egy célpont sebződik 1-et.",
+    "link": "elso_verig",
+    "type": [
+      "Bűbáj",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Dornodon",
+      "Nincs"
+    ],
+    "commonness": "ultraRare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás"
+    ]
+  },
+  {
+    "ID": 12542,
+    "name": "Enciklopedia Fantasia (2027)",
+    "text": "Áldozd fel: keverd vissza a kezedben lévő lapokat a paklidba, majd mindenképp keress elő eggyel több lapot, mint amennyit visszakevertél! Áramlás, 1_VP: mindenképp keress elő egy lapot!",
+    "link": "enciklopedia_fantasia_2027",
+    "type": [
+      "Tárgy",
+      "oltalom: 2"
+    ],
+    "color": [
+      "Színtelen",
+      "Nincs"
+    ],
+    "commonness": "ultraRare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "keresés"
+    ]
+  },
+  {
+    "ID": 12540,
+    "name": "Sorscsavar",
+    "text": "Kijátszásakor húzz 1 lapot! Minden pakli felső lapja képpel felfelé néz. Ha bármikor lapot húznál, dönthetsz úgy, hogy az ellenfeled paklijából húzol. (J), (1): következő körödben kapsz még egy húzás fázist.",
+    "link": "sorscsavar",
+    "type": [
+      "Bűbáj",
+      "ősmágia",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Elenios",
+      "Nincs"
+    ],
+    "commonness": "ultraRare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás"
+    ]
+  },
+  {
+    "ID": 12400,
+    "name": "Viaszgólem (2027)",
+    "text": "Kijátszásakor rakj rá 1 erőjelzőt, vagy kapsz 1 Gólemszilánkot. Nem cserélhet gazdát. (K), vegyél le egy jelzőt egy lapról: ellenfeled veszít 1_VP-t. (S), ha sebzést okoz, rakj rá 1 izomjelzőt!",
+    "link": "viaszgolem_2027",
+    "type": [
+      "Szörny",
+      "gólem",
+      "repül"
+    ],
+    "color": [
+      "Tharr",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "erőforrás",
+      "token"
+    ]
+  },
+  {
+    "ID": 12399,
+    "name": "Sziturena (2027)",
+    "text": "Kompenzáció: rakj 1 lényedre 1 izomjelzőt! Ha _etnikum_etnikum, költségéből 2_VP-t helyettesíthetsz egy lap Semmibe dobásával. Semlegesítés: lény. Ha nem semlegesített, minden lényed az alábbi képességet kapja: \"(P): kap 1 izomjelzőt.\"",
+    "link": "sziturena_2027",
+    "type": [
+      "Kalandozó",
+      "gnóm",
+      "manó",
+      "repül"
+    ],
+    "color": [
+      "Tharr",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "húzás"
+    ]
+  },
+  {
+    "ID": 12398,
+    "name": "Kincskereső goblin (2027)",
+    "text": "Kompenzáció és jelenés: kapsz 1 _*-t. (J): vegyél vissza egy tárgyat vagy goblint a gyűjtődből! (P): célpont lap a gyűjtőbe kerül. (E): Semmizés: 2, és gyógyulsz 2-t.",
+    "link": "kincskereso_goblin_2027",
+    "type": [
+      "Szörny",
+      "goblin",
+      "repül"
+    ],
+    "color": [
+      "Tharr",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "erőforrás",
+      "sebzés",
+      "semmizés"
+    ]
+  },
+  {
+    "ID": 12397,
+    "name": "Dobótőrgyár",
+    "text": "Kijátszásakor és minden köröd végén kapsz 1 Dobótőrt. Ha van a játékban és/vagy a gyűjtődben legalább 8 Dobótőr, megnyerted a játékot. Jelenés: kapsz 1 Dobótőrt.",
+    "link": "dobotorgyar",
+    "type": [
+      "Építmény",
+      "ősmágia",
+      "repül"
+    ],
+    "color": [
+      "Tharr",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "token"
+    ]
+  },
+  {
+    "ID": 12396,
+    "name": "Daes Mo'ran (2027)",
+    "text": "Költségéből minden egyes VP-t helyettesíthetsz 1_* elköltésével. Semlegesítés: lap. (J): egy gyűjtőből játssz ki egy nem varázslat lapot +(1)-ért!",
+    "link": "daes_moran_2027",
+    "type": [
+      "Avatár",
+      "goblin",
+      "repül",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Tharr",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "sebzés",
+      "visszavétel"
+    ]
+  },
+  {
+    "ID": 12395,
+    "name": "Antimágikus goblin (2027)",
+    "text": "Anti-mágia: 0, de ha +1_VP-ért játszod ki, anti-mágia: 1. Semlegesítés: varázslat. Ha _etnikum, kijátszásakor kapsz 1 _*-t. (P), 1_VP vagy _*:  megakadályoz egy varázslatot.",
+    "link": "antimagikus_goblin_2027",
+    "type": [
+      "Szörny",
+      "goblin"
+    ],
+    "color": [
+      "Tharr",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció"
+    ]
+  },
+  {
+    "ID": 12394,
+    "name": "Agyagformálás",
+    "text": "Kapsz egy jó, egy semleges, és egy gonosz jellemű tókent. Ha csak lényt kértél és _etnikum_etnikum, egy lényed kijátszáskori vagy aktiválást kívánó képessége ingyen létrejön.",
+    "link": "agyagformalas",
+    "type": [
+      "Általános",
+      "gólem",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Tharr",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "token"
+    ]
+  },
+  {
+    "ID": 12393,
+    "name": "A butaság terjedése (2027)",
+    "text": "Ha a gyűjtődből játszod ki, költsége 2_VP.  Ellenfeled eldob egy véletlenszerű lapot a Semmibe.",
+    "link": "a_butasag_terjedese_2027",
+    "type": [
+      "Általános",
+      "vízió"
+    ],
+    "color": [
+      "Tharr",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "dobatás"
+    ]
+  },
+  {
+    "ID": 12392,
+    "name": "Speciális védelem (2027)",
+    "text": "Megakadályoz egy lapot. Gyógyulsz 3-at, és célpont lényre rakhatsz 1 élet-, izom- vagy méregjelzőt",
+    "link": "specialis_vedelem_2027",
+    "type": [
+      "Azonnali",
+      "reakció",
+      "ősmágia",
+      "védekezés"
+    ],
+    "color": [
+      "Sheran",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "gyógyulás"
+    ]
+  },
+  {
+    "ID": 12391,
+    "name": "Nyálkás savcsóva",
+    "text": "Egy célpont sebződik 2-t. Ha X 1 vagy 2, célpont lap a Semmibe kerül, ha legalább 3, célpont lapot ellopod. Ha X legalább 2, húzz 1 lapot!",
+    "link": "nyalkas_savcsova",
+    "type": [
+      "Azonnali",
+      "reakció drágítás",
+      "sav"
+    ],
+    "color": [
+      "Sheran",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "húzás",
+      "lopás"
+    ]
+  },
+  {
+    "ID": 12390,
+    "name": "Kockázat nélkül nincs győzelem",
+    "text": "Költségéből helyettesíthetsz 3_VP-t egy lap kézből Semmibe dobásával, ha ezt nem tetted, [[1]]. Megakadályoz egy lapot.",
+    "link": "kockazat_nelkul_nincs_gyozelem",
+    "type": [
+      "Azonnali",
+      "reakció",
+      "védekezés"
+    ],
+    "color": [
+      "Sheran",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció"
+    ]
+  },
+  {
+    "ID": 12389,
+    "name": "Kifejlett sárkánykígyó (2027)",
+    "text": "6-os mérgezés. Kijátszásakor célpont lap a gyűjtőbe kerül, vagy ellenfeled veszít 1_VP-t. Halálsikoly: kapsz 1 Ifjú sárkánykígyót.  Áramlás: Semmizés: 3, és kapsz 1 Sárkánykígyó csemetét a kezedbe.",
+    "link": "kifejlett_sarkanykigyo_2027",
+    "type": [
+      "Szörny",
+      "sárkány",
+      "kígyó",
+      "repül",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Sheran",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "sebzés",
+      "semmizés"
+    ]
+  },
+  {
+    "ID": 12388,
+    "name": "Jana, a kertész",
+    "text": "Újrahasznosítás: 3. (J), (1): húzz 1 lapot, vagy vegyél vissza a gyűjtődből 1 Sheran lapot! (S): célpont Sheran lény kap 1 élet- vagy izomjelzőt.",
+    "link": "jana_a_kertesz",
+    "type": [
+      "Kalandozó",
+      "ember"
+    ],
+    "color": [
+      "Sheran",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "húzás",
+      "sebzés",
+      "gyógyulás",
+      "semmizés",
+      "visszavétel"
+    ]
+  },
+  {
+    "ID": 12387,
+    "name": "Beloran (2027)",
+    "text": "Ha van játékban méregjelző vagy mérgező lény, kijátszhatod 1_VP-ért is. Semlegesítés: lap. Ha nem semlegesítésként játszottad ki, kijátszásakor vegyél vissza egy lapot a gyűjtőből! 1-es mérgezés.",
+    "link": "beloran_2027",
+    "type": [
+      "Avatár",
+      "elf",
+      "repül"
+    ],
+    "color": [
+      "Sheran",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "visszavétel"
+    ]
+  },
+  {
+    "ID": 12386,
+    "name": "Pólusváltás",
+    "text": "Megakadályoz egy dobató forrást, és a kör végén húzz 1 lapot, VAGY megakadályoz egy húzó vagy kereső forrást, és ellenfeled eldob 1 véletlenszerű lapot.",
+    "link": "polusvaltas",
+    "type": [
+      "Azonnali",
+      "reakció",
+      "védekezés"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "húzás",
+      "dobatás"
+    ]
+  },
+  {
+    "ID": 12385,
+    "name": "Obszidián fókuszkristály (2027)",
+    "text": "Semlegesítés: azonnali. (J), _etnikum_etnikum_etnikum_etnikum: húzz 1 lapot!",
+    "link": "obszidian_fokuszkristaly_2027",
+    "type": [
+      "Tárgy",
+      "fókuszkristály"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "húzás"
+    ]
+  },
+  {
+    "ID": 12384,
+    "name": "Maedhros kedvence (2027)",
+    "text": "Csábítás: 2. (J): célpont max. 2-es költségű lapot ellopod, vagy húzz 1 lapot! (E): Semmizés: 1.",
+    "link": "maedhros_kedvence_2027",
+    "type": [
+      "Kalandozó",
+      "ember"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "lopás",
+      "semmizés"
+    ]
+  },
+  {
+    "ID": 12383,
+    "name": "Kristályőr (2027)",
+    "text": "Ebből a lapból 5-öt használhatsz. Játékban levő és kijátszott fókuszkristályaid {{1}}-t kapnak. (S), 1_VP: keress elő egy olyan fókuszkristályt, amilyen még nincs játékban! (S): kapsz 1 _*-t.",
+    "link": "kristalyor_2027",
+    "type": [
+      "Szörny",
+      "fókuszkristály",
+      "ősmágia"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "keresés",
+      "erőforrás",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12382,
+    "name": "Citrin fókuszkristály (2027)",
+    "text": "Semlegesítés: forrás. (P): válassz a következők közül egyet (ha _etnikum_etnikum, kettőt): gyógyulsz 3-at, kapsz 1 _*-t, egy célpont sebződik 3-at, kör végén húzz 1 lapot!",
+    "link": "citrin_fokuszkristaly_2027",
+    "type": [
+      "Tárgy",
+      "fókuszkristály",
+      "oltalom: 0"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "húzás",
+      "erőforrás",
+      "sebzés",
+      "gyógyulás"
+    ]
+  },
+  {
+    "ID": 12381,
+    "name": "Balladák könyve (2027)",
+    "text": "Ha nincs a paklidban és a kiegészítődben együttesen olyan lap, amiből 2-nél többel játszol, akkor kijátszhatod 1_VP-ért. (P), (1): keress elő egy jó jellemű lapot!",
+    "link": "balladak_konyve_2027",
+    "type": [
+      "Tárgy",
+      "-"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "keresés"
+    ]
+  },
+  {
+    "ID": 12380,
+    "name": "Anna, a tisztás védelmezője",
+    "text": "(P): megakadályoz egy reakciót, vagy egy lapodra ható forrást. (E), ha aktív vagy (1): célpont lap passzivizálódik, és kap 2 dermesztésjelzőt. (J), 2 szintlépés: húzz 1 lapot!",
+    "link": "anna_a_tisztas_vedelmezoje",
+    "type": [
+      "Kalandozó",
+      "ember",
+      "repül"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "húzás"
+    ]
+  },
+  {
+    "ID": 12379,
+    "name": "Akvamarin fókuszkristály (2027)",
+    "text": "X annyi, ahány reakciót ellenfeled kijátszott ebben a körben. Kijátszásakor kapsz 1 _* -t. (P): kör végén vegyél vissza 1 lapot a gyűjtődből, VAGY húzz 1-et (ha a húzott lap fókuszkristály, húzz még 1-et!)",
+    "link": "akvamarin_fokuszkristaly_2027",
+    "type": [
+      "Tárgy",
+      "fókuszkristály",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "visszavétel"
+    ]
+  },
+  {
+    "ID": 12378,
+    "name": "Thu'zad fortélya",
+    "text": "X max. 3. Költségéből max. X VP-t helyettesíthetsz 1-1 jelző levételével lapokról. Húzz 1 lapot! Max. ÉP-d megnő X+4-el, gyógyulsz X+4-et, és ha X min. 2, dönthetsz úgy, hogy nem lehet több lapot kijátszani a körben.",
+    "link": "thuzad_fortelya",
+    "type": [
+      "Azonnali",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Raia",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "gyógyulás"
+    ]
+  },
+  {
+    "ID": 12377,
+    "name": "Lovagi becsület",
+    "text": "Max. ÉP-d nő 5-tel, gyógyulsz 5-öt és húzz 1 lapot! Ha ebben vagy az előző körben ellenfelednek sikeresen létrejött reakciója, neked pedig nem, [[1]], és ellenfeled eldob 1 véletlenszerű lapot.",
+    "link": "lovagi_becsulet",
+    "type": [
+      "Azonnali",
+      "ősmágia"
+    ],
+    "color": [
+      "Raia",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "gyógyulás",
+      "dobatás"
+    ]
+  },
+  {
+    "ID": 12376,
+    "name": "Hajron",
+    "text": "(J): keress elő vagy vegyél vissza a gyűjtődből egy lapot, amin a \"gyógy\" szó szerepel, akár ragozva is! (K): max. ÉP-d nő 2-vel, és egy célpont gyógyul 2-t.",
+    "link": "hajron",
+    "type": [
+      "Kalandozó",
+      "ember",
+      "háló",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Raia",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "keresés",
+      "sebzés",
+      "gyógyulás"
+    ]
+  },
+  {
+    "ID": 12375,
+    "name": "Fenrir, az őrző",
+    "text": "Nem lehet forrás célpontja. Időleges hatás, 3: Minden kör végén gyógyulsz 3-at, és minden köröd végén húzz 1 lapot! 1_VP(1), dobd a kezedből a Semmibe: a kör véget ér.",
+    "link": "fenrir_az_orzo",
+    "type": [
+      "Szörny",
+      "repül",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Raia",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12374,
+    "name": "Borax krónikása",
+    "text": "Élet: 1. (J): keress elő egy kalandozót!  (P), dobj el egy kalandozót a kezedből: vegyél vissza egy másik kalandozót a gyűjtődből!",
+    "link": "borax_kronikasa",
+    "type": [
+      "Kalandozó",
+      "ember",
+      "repül",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Raia",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "keresés",
+      "sebzés",
+      "visszavétel"
+    ]
+  },
+  {
+    "ID": 12373,
+    "name": "Borax király (2027)",
+    "text": "Élet: 1. X szintlépés: minden kalandozód, aki nem Borax király, kap +X/+X-et. Lapjaid nem cserélhetnek gazdát, és nem veszíthetik el képességeiket. (S), (1): kap 1 izomjelzőt. (J): húzz 1 lapot!",
+    "link": "borax_kiraly_2027",
+    "type": [
+      "Kalandozó",
+      "ember"
+    ],
+    "color": [
+      "Raia",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12372,
+    "name": "Yeti nagymogul (2027)",
+    "text": "Ha _etnikum_etnikum, költsége 1_VP.(1) és _ősmágia. Semlegesítés: nem Leah lap.  Minden _hideg lényed +1/+1-et és az alábbi képességet kapja: \"Halálsikoly: ellenfeled sebződik 2-t\".",
+    "link": "yeti_nagymogul_2027",
+    "type": [
+      "Szörny",
+      "yeti",
+      "hideg",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Leah",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12371,
+    "name": "Védelmező motyogó (2027)",
+    "text": "Kijátszásakor egy pakli tetejéről dobj 2 lapot a Semmibe, és rakhatsz 1 célpont lapra 2 dermesztésjelzőt. (S), feltámad, de ha nem _etnikum_etnikum, költsége +(1). (P): gyógyulsz 3-t és kör végén húzz 1 lapot!",
+    "link": "vedelmezo_motyogo_2027",
+    "type": [
+      "Szörny",
+      "motyogó",
+      "élőholt",
+      "repül"
+    ],
+    "color": [
+      "Leah",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "húzás",
+      "gyógyulás"
+    ]
+  },
+  {
+    "ID": 12370,
+    "name": "Re'vah sugárduzzasztó (2027)",
+    "text": "Élet: 1. Kijátszásakor húzz 1 lapot! (K), ha sikeresen kijátszol egy lapot, aminek fix költségű áramlása van, az áramlása ingyen létrejön. Áramlás: 2_VP és kör végén húzz 1 lapot!",
+    "link": "revah_sugarduzzaszto_2027",
+    "type": [
+      "Szörny",
+      "éjfatty",
+      "repül",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Leah",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "erőforrás"
+    ]
+  },
+  {
+    "ID": 12369,
+    "name": "Motyogó kínzómester (2027)",
+    "text": "Ha _etnikum, [[1]]. Élet: 1. (S): ellenfeled eldob 3 lapot a paklija tetejéről, és 1 véletlenszerűt a kezéből a Semmibe, de ha elköltesz (1)-t, akkor általad választottat.",
+    "link": "motyogo_kinzomester_2027",
+    "type": [
+      "Szörny",
+      "motyogó",
+      "élőholt",
+      "ősmágia",
+      "repül"
+    ],
+    "color": [
+      "Leah",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "sebzés",
+      "dobatás"
+    ]
+  },
+  {
+    "ID": 12368,
+    "name": "Motyogó jós",
+    "text": "Kompenzáció és halálsikoly: kapsz 1 aktív Csattogó krabbert. (S), dobd a paklid felső lapját a gyűjtőbe: ha a költsége páros, kapsz 1_VP-t (kivéve 1. körben) és húzz 1 lapot, ha páratlan, visszavehetsz 1 lapot a gyűjtődből (akár a dobottat is)!",
+    "link": "motyogo_jos",
+    "type": [
+      "Szörny",
+      "motyogó",
+      "élőholt",
+      "repül"
+    ],
+    "color": [
+      "Leah",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "erőforrás",
+      "visszavétel",
+      "token"
+    ]
+  },
+  {
+    "ID": 12367,
+    "name": "Bundás yeti (2027)",
+    "text": "Semlegesítés: forrás. Ha Leah lényre ható vagy reagáló forrást semlegesítesz, költsége 1_VP. (K3), [1]: ellenfeled és minden nem _hideg lény sebződik 1-et.",
+    "link": "bundas_yeti_2027",
+    "type": [
+      "Szörny",
+      "yeti",
+      "hideg"
+    ],
+    "color": [
+      "Leah",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12366,
+    "name": "A vámpírok bálja (2027)",
+    "text": "Ha ÉP-d ugyanannyi vagy több, mint ellenfelednek, megakadályoz egy asztalon maradó lapot, ha kevesebb,egy varázslatot. Ezután minden játékos sebződik 2-t.",
+    "link": "a_vampirok_balja_2027",
+    "type": [
+      "Azonnali",
+      "vámpír",
+      "reakció",
+      "védekezés"
+    ],
+    "color": [
+      "Leah",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció"
+    ]
+  },
+  {
+    "ID": 12365,
+    "name": "A felejtés harcosa (2027)",
+    "text": "(S), feltámad. Kijátszásakor dobj 2 lapot a paklid tetejéről a gyűjtődbe! Ha megsebez egy lényt vagy építményt, az mindenképpen a Semmibe kerül. Ha játékost sebzett meg, rakd a játékos gyűjtőjét a Semmibe!",
+    "link": "a_felejtes_harcosa_2027",
+    "type": [
+      "Szörny",
+      "kísértet",
+      "repül"
+    ],
+    "color": [
+      "Leah",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "semmizés"
+    ]
+  },
+  {
+    "ID": 12364,
+    "name": "Zu'lit apró mozdulata",
+    "text": "X max. 3. Költségéből max. X+1 VP-t helyettesíthetsz 1-1 jelző levételével lapokról. Húzz 1 lapot! Ossz el célpontok közt X+2 sebzést, és ha X min. 2, megakadályozhatsz egy nem lény lapot.",
+    "link": "zulit_apro_mozdulata",
+    "type": [
+      "Azonnali",
+      "villám",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Fairlight",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "húzás",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12363,
+    "name": "Manaszonda (2027)",
+    "text": "Ha megsebzi az ellenfeledet, ellopsz tőle 3_VP-t.  Kijátszhatod általános varázslatként is, ekkor kapsz 6_VP-t.",
+    "link": "manaszonda_2027",
+    "type": [
+      "Szörny",
+      "repül",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Fairlight",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "erőforrás",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12362,
+    "name": "Elemi Argon (2027)",
+    "text": "Ha sebzést okoz, ellopsz annyi VP-t, amennyit sebzett (kivéve 1. körben). (K): Semmizés: _etnikum+1. (J): vegyél vissza egy varázslatot vagy elementált a gyűjtődből!",
+    "link": "elemi_argon_2027",
+    "type": [
+      "Szörny",
+      "elementál",
+      "repül",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Fairlight",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "erőforrás",
+      "semmizés",
+      "visszavétel"
+    ]
+  },
+  {
+    "ID": 12361,
+    "name": "Ekn'koglu csöppség",
+    "text": "Ha ebben vagy az előző körben használtál áramlást, _ősmágia, és költsége (1). Semlegesítés: reakció vagy varázslat. Áramlás: egy célpont sebződik vagy gyógyul 3-at.",
+    "link": "eknkoglu_csoppseg",
+    "type": [
+      "Szörny",
+      "éjfatty"
+    ],
+    "color": [
+      "Fairlight",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "sebzés",
+      "gyógyulás"
+    ]
+  },
+  {
+    "ID": 12360,
+    "name": "Azbesztsörényű pegazus (2027)",
+    "text": "Semlegesítés: nem lény lap. Ha _etnikum_etnikum, élet: 1. Ha sebzést okoz az ütés fázisodban, vedd vissza egy lapodat a gyűjtődből!",
+    "link": "azbesztsorenyu_pegazus_2027",
+    "type": [
+      "Szörny",
+      "pegazus",
+      "repül"
+    ],
+    "color": [
+      "Fairlight",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12359,
+    "name": "Aranymetszés (2027)",
+    "text": "Megakadályoz egy nem építmény lapot. Ha ellenfeled nem költött rá legalább 2_VP-t, gyógyulsz 4-et és a lap a Semmibe kerül, egyébként kap 1_VP-t.",
+    "link": "aranymetszes_2027",
+    "type": [
+      "Azonnali",
+      "reakció",
+      "védekezés"
+    ],
+    "color": [
+      "Fairlight",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "gyógyulás"
+    ]
+  },
+  {
+    "ID": 12358,
+    "name": "Varn Banett királynő (2027)",
+    "text": "(K), 3 ÉP vagy _etnikum, mutasd meg, ha ellenfeled forrása vagy egy lényed költségének helyettesítése miatt lapot dobnál a kezedből: eggyel kevesebb lapot kell dobnod (2. körtől). (J): ossz el lényeid között 3 erőjelzőt!",
+    "link": "varn_banett_kiralyno_2027",
+    "type": [
+      "Szörny",
+      "manó",
+      "repül"
+    ],
+    "color": [
+      "Elenios",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12357,
+    "name": "Tarka láng",
+    "text": "X annyi, ahány lapot kijátszott ellenfeled ebben a körben. Semlegesítés: reakció vagy varázslat. (K), feltámad. (K), ellenfeled kézből kijátszott lapja +1_VP-be kerül.",
+    "link": "tarka_lang",
+    "type": [
+      "Szörny",
+      "főnix",
+      "tűz",
+      "repül"
+    ],
+    "color": [
+      "Elenios",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12356,
+    "name": "Szilmill bűbájmester (2027)",
+    "text": "Semlegesítés: hatás. (J), kijátszhatsz ellenfeled gyűjtőjéből egy varázslatot, mintha a kezedben lenne.",
+    "link": "szilmill_bubajmester_2027",
+    "type": [
+      "Szörny",
+      "háló",
+      "védekezés"
+    ],
+    "color": [
+      "Elenios",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "visszavétel"
+    ]
+  },
+  {
+    "ID": 12355,
+    "name": "Sárkányfőnix (2027)",
+    "text": "Semlegesítés: asztalon maradó lap, de ha _etnikum_etnikum, lap. (E), (1), áldozd fel egy _tűz lapodat: kapsz 1 Főnix fiókát.",
+    "link": "sarkanyfonix_2027",
+    "type": [
+      "Szörny",
+      "sárkány",
+      "főnix",
+      "tűz"
+    ],
+    "color": [
+      "Elenios",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "token"
+    ]
+  },
+  {
+    "ID": 12354,
+    "name": "Mentát familiárisa (2027)",
+    "text": "Minden varázslatod és sárkányod 1_VP-vel olcsóbb (de legalább 1_VP). (J), (1): keress elő egy varázslatot vagy sárkányt! (K), (1): kör végéig +_etnikum sebzést kap.",
+    "link": "mentat_familiarisa_2027",
+    "type": [
+      "Szörny",
+      "sárkány",
+      "repül",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Elenios",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "keresés",
+      "erőforrás",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12353,
+    "name": "Fürge manó (2027)",
+    "text": "Költségéből 2_VP-t helyettesíthetsz egy lap Semmibe dobásával. Semlegesítés: lap, de ha dobtál neki, max. olyan költségű lapot semlegesíthetsz, mint a dobott lap költsége.",
+    "link": "furge_mano_2027",
+    "type": [
+      "Szörny",
+      "manó",
+      "repül"
+    ],
+    "color": [
+      "Elenios",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció"
+    ]
+  },
+  {
+    "ID": 12352,
+    "name": "Főnix tűzreinkarnátor (2027)",
+    "text": "Kijátszásakor célpont lény vagy játékos sebződik 3-at. (S), ha ellenfeled egy lényét egy forrástól tűzsebzés érné: helyette ellophatod. (S), feltámad, de ekkor költsége +(1).",
+    "link": "fonix_tuzreinkarnator_2027",
+    "type": [
+      "Szörny",
+      "főnix",
+      "tűz",
+      "repül"
+    ],
+    "color": [
+      "Elenios",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "sebzés",
+      "lopás"
+    ]
+  },
+  {
+    "ID": 12351,
+    "name": "Főnix születik (2027)",
+    "text": "Célpont max. X-es költségű lap a Semmibe kerül, és ha lény volt, kapsz 1 Főnix fiókát, és ha X legalább 2, rakj a Főnix fiókára 1 izomjelzőt!",
+    "link": "fonix_szuletik_2027",
+    "type": [
+      "Azonnali",
+      "főnix",
+      "tűz",
+      "életkioltó",
+      "oltalom: 0"
+    ],
+    "color": [
+      "Elenios",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "húzás",
+      "token"
+    ]
+  },
+  {
+    "ID": 12350,
+    "name": "Tirranda (2027)",
+    "text": "Ha _etnikum, akkor _védekezés.  (S): célpont, max. 2-es költségű lapot ellopod. (E), áldozd fel egy lapod: kapsz egy semleges vagy gonosz jellemű tókent. Halálsikoly, ha nem loptál még vele: 1_VP.",
+    "link": "tirranda_2027",
+    "type": [
+      "Kalandozó",
+      "árnymanó",
+      "háló"
+    ],
+    "color": [
+      "Dornodon",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "lopás",
+      "token"
+    ]
+  },
+  {
+    "ID": 12349,
+    "name": "Quwarg lávahajító",
+    "text": "Kijátszhatod reakcióként is egy lapra, ekkor kapsz annyi Nyomorult quwargot, amennyi a lap költsége volt (max. 3-at). (K), áldozd fel egy lényedet: egy célpont sebződik 3-at, vagy célpont lényre rakj 1 izomjelzőt!",
+    "link": "quwarg_lavahajito",
+    "type": [
+      "Szörny",
+      "quwarg",
+      "tűz",
+      "ősmágia"
+    ],
+    "color": [
+      "Dornodon",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "húzás",
+      "sebzés",
+      "token"
+    ]
+  },
+  {
+    "ID": 12348,
+    "name": "Lélekenergia kinyerése (2027)",
+    "text": "X célpont lény a gyűjtőbe kerül, és X-szer választhatsz: vagy kapsz 2_VP-t, vagy húzol 1 lapot, vagy gyógyulsz 4-et.",
+    "link": "lelekenergia_kinyerese_2027",
+    "type": [
+      "Azonnali",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Dornodon",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "húzás",
+      "erőforrás",
+      "gyógyulás"
+    ]
+  },
+  {
+    "ID": 12347,
+    "name": "Landragór",
+    "text": "Kijátszásakor minden lény a tartalékba kerül, majd az ellenfél minden lapja passzivizálódik. Minden, nem sárkány lap passzívan jön játékba, és az előkészítő fázisban nem aktivizálódnak. Az 1 vagy kisebb költségű lapok képességei nem működnek.",
+    "link": "landragor",
+    "type": [
+      "Szörny",
+      "sárkány",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Dornodon",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12346,
+    "name": "Királyi orgyilkos (2027)",
+    "text": "Nem lehet megsebezni. Ha van lény a gyűjtődben, nem lehet az ellenfél forrásának célpontja. (J): célpont lap a gyűjtőbe kerül, és kapsz 1 Dobótőrt.",
+    "link": "kiralyi_orgyilkos_2027",
+    "type": [
+      "Kalandozó",
+      "árnymanó",
+      "KF",
+      "repül",
+      "életkioltó",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Dornodon",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "sebzés",
+      "token"
+    ]
+  },
+  {
+    "ID": 12345,
+    "name": "Gormathion, a pokol lángja (2027)",
+    "text": "X annyi, ahány _etnikum-e van, de max. 3. Kézből kijátszásakor válassz az előkészítő és húzás fázisok közül, ellenfeled következő ilyen fázisa elmarad. Minden _tűz forrásod +1-et sebez. (S): egy célpont sebződik 2-t.",
+    "link": "gormathion_a_pokol_langja_2027",
+    "type": [
+      "Avatár",
+      "tűz",
+      "horgony",
+      "repül"
+    ],
+    "color": [
+      "Dornodon",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12344,
+    "name": "Antimágikus kastély",
+    "text": "Anti-mágia: 1. (S): húzz 1 lapot, és nézzétek meg ellenfeled paklijának felső lapját, ha az egy varázslat, ha akarod, dobja a Semmibe vagy a gyűjtőbe. Minden kör végén sebződik 3-at, akinek több varázslat van a gyűjtőjében.",
+    "link": "antimagikus_kastely",
+    "type": [
+      "Építmény",
+      "repül"
+    ],
+    "color": [
+      "Dornodon",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "sebzés",
+      "dobatás"
+    ]
+  },
+  {
+    "ID": 12343,
+    "name": "A mytokronitok átka (2027)",
+    "text": "Megakadályoz egy lapot. Költségéből helyettesíthetsz max. annyi VP-t egy-egy [1] elköltésével, amennyi a lap alapköltsége. Ha nem költöttél rá VP-t, sebződsz 4-et.",
+    "link": "a_mytokronitok_atka_2027",
+    "type": [
+      "Azonnali",
+      "reakció",
+      "védekezés"
+    ],
+    "color": [
+      "Dornodon",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció"
+    ]
+  },
+  {
+    "ID": 12342,
+    "name": "Varkaudar törzsfőnök",
+    "text": "Élet: 1. (J): a következő húzás fázisodban +1 lapot húzol. (K): egy célpont lapot a gyűjtőbe küldhetsz, gyógyulsz 3-at és Semmizés: 2. Ha ellenfeled kezdte több lappal a játékot, képességeit nem veszítheti el.",
+    "link": "varkaudar_torzsfonok",
+    "type": [
+      "Szörny",
+      "varkaudar",
+      "ősmágia",
+      "repül",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Chara-din",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "húzás",
+      "sebzés",
+      "dobatás",
+      "semmizés"
+    ]
+  },
+  {
+    "ID": 12341,
+    "name": "Varkaudar pusztító (2027)",
+    "text": "(J): egy célpont lapot a gyűjtőbe küldhetsz, vagy ellenfeled eldob 1 véletlenszerű lapot (ha ellenfeled kezdte több lappal a játékot, mindkettő). (S), feltámad, de ekkor költsége +(1),",
+    "link": "varkaudar_pusztito_2027",
+    "type": [
+      "Szörny",
+      "varkaudar",
+      "repül"
+    ],
+    "color": [
+      "Chara-din",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "sebzés",
+      "dobatás"
+    ]
+  },
+  {
+    "ID": 12340,
+    "name": "Tönhe, a füstgólem (2027)",
+    "text": "X annyi, ahány _etnikum-e van, de max. 3. Semlegesítés: lap. Lapjaid nem cserélhetnek gazdát. (K), rakj rá egy -1/-1-es jelzőt: kapsz 1_VP-t és ellenfeled veszít 1_VP-t.",
+    "link": "tonhe_a_fustgolem_2027",
+    "type": [
+      "Avatár",
+      "gólem",
+      "tűz",
+      "repül",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Chara-din",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "erőforrás",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12339,
+    "name": "Tók, az orgling legenda (2027)",
+    "text": "Kijátszásakor ellenfeled eldob 1 véletlenszerű lapot, de ha _etnikum_etnikum, akkor általad választottat. (E), 1_VP, áldozd fel: kör végén húzz 1 lapot! 1_VP: az előkészítő fázisodban vedd vissza a gyűjtődből!",
+    "link": "tok_az_orgling_legenda_2027",
+    "type": [
+      "Szörny",
+      "orgling",
+      "repül"
+    ],
+    "color": [
+      "Chara-din",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "sebzés",
+      "dobatás"
+    ]
+  },
+  {
+    "ID": 12338,
+    "name": "Móleon (2027)",
+    "text": "1-es mérgezés. (J): ellenfeled eldob annyi véletlenszerű lapot, ahány mérgező lény van játékban (de max. 3-at), ezek közül egy általa választottat a Semmibe.",
+    "link": "moleon_2027",
+    "type": [
+      "Szörny",
+      "-"
+    ],
+    "color": [
+      "Chara-din",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "dobatás"
+    ]
+  },
+  {
+    "ID": 12337,
+    "name": "Martian tanítványa (2027)",
+    "text": "Kompenzáció és halálsikoly: rakj játékba a kezedből vagy gyűjtődből egy max. 2-es költségű Thargodant! (P): vedd vissza egy lapodat a gyűjtődből vagy a játékból a kezedbe, vagy húzz 1 lapot! (S): kapsz 1 _*-t.",
+    "link": "martian_tanitvanya_2027",
+    "type": [
+      "Szörny",
+      "thargodan",
+      "repül"
+    ],
+    "color": [
+      "Chara-din",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "erőforrás",
+      "visszavétel"
+    ]
+  },
+  {
+    "ID": 12336,
+    "name": "Karimon átka",
+    "text": "X max. 3. Költségéből max. X+1 VP-t helyettesíthetsz 1-1 jelző levételével lapokról. Húzz 1 lapot! X célpont lapot a gyűjtőbe küldhetsz, és ha legalább 2_VP-t költöttél rá, ellenfeled eldob 1 lapot.",
+    "link": "karimon_atka",
+    "type": [
+      "Azonnali",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Chara-din",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "húzás",
+      "dobatás"
+    ]
+  },
+  {
+    "ID": 12335,
+    "name": "Bazmaon oltára",
+    "text": "Ha_etnikum_etnikum, költsége (2). Semlegesítés: forrás. Ha nem semlegesített, kijátszásakor keress elő egy Chara-din lényt! (P): kapsz 1 _*-t.",
+    "link": "bazmaon_oltara",
+    "type": [
+      "Építmény",
+      "thargodan"
+    ],
+    "color": [
+      "Chara-din",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "keresés",
+      "erőforrás"
+    ]
+  },
+  {
+    "ID": 12334,
+    "name": "Perta, a pegazusmesternő",
+    "text": "(S), kijátszásakor, és ha sikeresen kijátszol egy _etnikum lapot, húzz 1 lapot! (J): egy célpont lényt a gyűjtőbe küldhetsz, és kapsz 1_VP-t, de ha van rajta kívül játékban _etnikum lapod, lapot is célozhatsz.",
+    "link": "perta_a_pegazusmesterno",
+    "type": [
+      "Kalandozó",
+      "ember",
+      "pegazus",
+      "repül",
+      "életkioltó",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Színtelen",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "húzás",
+      "erőforrás",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12333,
+    "name": "Tharr harcos lovagja (2027)",
+    "text": "Ha sebzést okoz, kapsz 1 *-t és 1 Dobótőrt.  Minden Tharr forrásod +1 sebzést okoz. (S), feltámad. (J), _*: kapsz még egy harci fázist.",
+    "link": "tharr_harcos_lovagja_2027",
+    "type": [
+      "Kalandozó",
+      "kobudera",
+      "repül",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Tharr",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "sebzés",
+      "token"
+    ]
+  },
+  {
+    "ID": 12332,
+    "name": "Kalimász (2027)",
+    "text": "3 építőnek számít.  (P), 1_VP: minden építményed aktivizálódik. Ha passzív, építményeidet nem lehet 2-es vagy kisebb költségű lappal célozni.",
+    "link": "kalimasz_2027",
+    "type": [
+      "Kalandozó",
+      "gnóm",
+      "repül"
+    ],
+    "color": [
+      "Tharr",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "erőforrás"
+    ]
+  },
+  {
+    "ID": 12331,
+    "name": "Goblin kristály",
+    "text": "Kijátszása köre végén húzz 1 lapot! (P): a következő goblinod 1_VP-vel olcsóbb lesz (de nem mehet így 1_VP alá). _*, áldozd fel:  kapsz _etnikum VP-t (2. körtől, és max. annyit, ahányadik kör van).",
+    "link": "goblin_kristaly",
+    "type": [
+      "Tárgy",
+      "goblin",
+      "ősmágia"
+    ],
+    "color": [
+      "Tharr",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "erőforrás"
+    ]
+  },
+  {
+    "ID": 12330,
+    "name": "Fejvadász (2027)",
+    "text": "Anti-semlegesítés: 0. Ha megöl egy lényt vagy lerombol egy építményt, kapsz 1_VP-t és húzz 1 lapot! (J): ellenfeled minden lénye és építménye sebződik 2-t.",
+    "link": "fejvadasz_2027",
+    "type": [
+      "Kalandozó",
+      "ember",
+      "repül"
+    ],
+    "color": [
+      "Tharr",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "erőforrás",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12329,
+    "name": "Bátor manó (2027)",
+    "text": "Költségéből 2_VP-t helyettesíthetsz egy lény Semmibe dobásával. Kijátszásakor célpont lap a gyűjtőbe kerül, és ha oltalmas lap volt, húzz 1 lapot! Halálsikoly: kör végén húzz 2 lapot!",
+    "link": "bator_mano_2027",
+    "type": [
+      "Szörny",
+      "manó",
+      "repül"
+    ],
+    "color": [
+      "Tharr",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "húzás",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12328,
+    "name": "Sheran békelovagja (2027)",
+    "text": "Újrahasznosítás: 2. 1-es mérgezés. Ha sebzést okoz, célpontok közt eloszthatsz 3 méregjelzőt. (S), feltámad. (J), vegyél le lapokról X jelzőt: megakadályoz egy X-es lapot.",
+    "link": "sheran_bekelovagja_2027",
+    "type": [
+      "Kalandozó",
+      "alakváltó",
+      "repül",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Sheran",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "reakció",
+      "sebzés",
+      "gyógyulás",
+      "semmizés"
+    ]
+  },
+  {
+    "ID": 12327,
+    "name": "Quwarg méreg (2027)",
+    "text": "Rakj ellenfeled minden lényére 1 méregjelzőt! Ha a gyűjtődben van, ellenfeled lényeinek nem működnek a képességei, ha méregjelző van rajtuk.",
+    "link": "quwarg_mereg_2027",
+    "type": [
+      "Azonnali",
+      "-"
+    ],
+    "color": [
+      "Sheran",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés"
+    ]
+  },
+  {
+    "ID": 12326,
+    "name": "Királykobra",
+    "text": "Kompenzáció és halálsikoly: célpont lényre rakhatsz 1 méregjelzőt. 1-es mérgezés. Ha ellenfeled egy lényén méregjelző van, annak nem működnek a speciális képességei. (K): célpont lényre rakj 1 méregjelzőt!",
+    "link": "kiralykobra",
+    "type": [
+      "Szörny",
+      "kígyó",
+      "repül"
+    ],
+    "color": [
+      "Sheran",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés"
+    ]
+  },
+  {
+    "ID": 12325,
+    "name": "Ifjú sárkánykígyó (2027)",
+    "text": "3-as mérgezés. (P): célpont nem lény lap a gyűjtőbe kerül.  Áldozd fel: keress elő egy Kifejlett sárkánykígyót! Halálsikoly: kapsz 1 Sárkánykígyó csemetét.",
+    "link": "ifju_sarkanykigyo_2027",
+    "type": [
+      "Szörny",
+      "sárkány",
+      "kígyó",
+      "repül"
+    ],
+    "color": [
+      "Sheran",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "keresés",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12324,
+    "name": "Fekete áspis",
+    "text": "4-es mérgezés. Ha ellenfeled egy lényén a méregjelzők száma eléri vagy meghaladja a lény aktuális ÉP-jét, az azonnal a gyűjtőbe kerül (ez a képesség a gyűjtőből is működik).",
+    "link": "fekete_aspis",
+    "type": [
+      "Szörny",
+      "kígyó",
+      "repül"
+    ],
+    "color": [
+      "Sheran",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12323,
+    "name": "Smaragd fókuszkristály (2027)",
+    "text": "(P): egy célpont sebződik vagy gyógyul _etnikum-et (de játékos max. 5-öt). Áramlás:  kapsz 2 _*-t.",
+    "link": "smaragd_fokuszkristaly_2027",
+    "type": [
+      "Tárgy",
+      "fókuszkristály"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "erőforrás",
+      "sebzés",
+      "gyógyulás"
+    ]
+  },
+  {
+    "ID": 12322,
+    "name": "Rhatt nagyobb bajnoka (2027)",
+    "text": "Blokkolás: 4. Ha megsebzi az ellenfeled, max. VP-je annyival csökken, mint amennyit sebződött. 1 szintlépés, láthatatlan.",
+    "link": "rhatt_nagyobb_bajnoka_2027",
+    "type": [
+      "Kalandozó",
+      "óriás",
+      "repül",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12321,
+    "name": "Blokkoló tigris (2027)",
+    "text": "Blokkolás: 6. Kijátszásakor ellenfeled tartalékjába kerül. Jelenés: blokkolás: 3.",
+    "link": "blokkolo_tigris_2027",
+    "type": [
+      "Szörny",
+      "-"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": []
+  },
+  {
+    "ID": 12320,
+    "name": "Berill fókuszkristály (2027)",
+    "text": "(P): ellopsz egy max. X-es költségű lapot, ahol X a játékban levő fókuszkristályok száma. Halálsikoly: kör végén vegyél vissza egy max. 1-es, fix költségű tárgyat a gyűjtődből!",
+    "link": "berill_fokuszkristaly_2027",
+    "type": [
+      "Tárgy",
+      "fókuszkristály"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "lopás",
+      "visszavétel"
+    ]
+  },
+  {
+    "ID": 12319,
+    "name": "Achát fókuszkristály (2027)",
+    "text": "(J): Kapsz 1 _*-t, vagy húzz 1 lapot, VAGY kör végén kapsz 1 _*-t és húzz 1 lapot! Áldozd fel: egy célpont sebződik _etnikum+1-et (max. 7-et). Áramlás: kapsz 2 _*-t.",
+    "link": "achat_fokuszkristaly_2027",
+    "type": [
+      "Tárgy",
+      "fókuszkristály",
+      "ereklye"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "erőforrás",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12318,
+    "name": "Zarándok (2027)",
+    "text": "Élet: 4. (K): vegyél le egy lényedről 1 életjelzőt: egy célpont gyógyul 3-at, vagy Semmizés: 3, ÉS kapsz 1_VP-t.",
+    "link": "zarandok_2027",
+    "type": [
+      "Kalandozó",
+      "kobudera",
+      "ősmágia"
+    ],
+    "color": [
+      "Raia",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "erőforrás",
+      "sebzés",
+      "gyógyulás",
+      "semmizés"
+    ]
+  },
+  {
+    "ID": 12317,
+    "name": "Raia szent lovagja (2027)",
+    "text": "Élet: 1. Ha sebződik, ossz el annyi sebzést célpontok között, amennyit sebződött! (K): egy célpont sebződik vagy gyógyul 3-at.",
+    "link": "raia_szent_lovagja_2027",
+    "type": [
+      "Kalandozó",
+      "ember",
+      "repül"
+    ],
+    "color": [
+      "Raia",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "sebzés",
+      "gyógyulás"
+    ]
+  },
+  {
+    "ID": 12316,
+    "name": "Raia kereszteslovagja (2027)",
+    "text": "Ha sebzést okoz, max. ÉP-d nő annyival és gyógyulsz annyit, amennyit sebzett. Őrposztod mérete eggyel nagyobb. (S), feltámad. (J): kapsz 1 Kisebb angyalt, és a kör véget ér.",
+    "link": "raia_kereszteslovagja_2027",
+    "type": [
+      "Kalandozó",
+      "ember",
+      "repül",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Raia",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "sebzés",
+      "gyógyulás",
+      "token"
+    ]
+  },
+  {
+    "ID": 12315,
+    "name": "Mágikus fagyasztás",
+    "text": "Rakj célpont lapra max. 2 dermesztésjelzőt! Kapsz annyi VP-t, ahány dermesztésjelző van játékban, de max. 4-et. Ha legalább 3_VP-t kaptál, akkor kör végén húzz 1 lapot!",
+    "link": "magikus_fagyasztas",
+    "type": [
+      "Általános",
+      "hideg"
+    ],
+    "color": [
+      "Raia",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "erőforrás"
+    ]
+  },
+  {
+    "ID": 12314,
+    "name": "Krónikaőr (2027)",
+    "text": "Kijátszásakor keress elő egy fix költségű Raia tárgyat, a kör végéig ingyen kijátszhatod. (S), dobd el 1 nem kalandozó lapodat a Semmibe: húzz 1 lapot!",
+    "link": "kronikaor_2027",
+    "type": [
+      "Kalandozó",
+      "kobudera"
+    ],
+    "color": [
+      "Raia",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "keresés"
+    ]
+  },
+  {
+    "ID": 12313,
+    "name": "Jégmester",
+    "text": "Kijátszásakor, és ha sebzést okoz, kapsz 1 Jégcsapot. (J): kapsz egy Mágikus fagyasztást a kezedbe.",
+    "link": "jegmester",
+    "type": [
+      "Kalandozó",
+      "ember",
+      "repül",
+      "hideg",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Raia",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "sebzés",
+      "token"
+    ]
+  },
+  {
+    "ID": 12312,
+    "name": "Végső rothadás",
+    "text": "Kijátszásakor húzz 1 lapot! A játékosok max. ÉP-je nem nőhet, ez a képesség a gyűjtőből is működik. (J): célpont lap elveszíti képességeit. Ha ellenfeled kisemmizi, max. ÉP-je csökken 5-tel.",
+    "link": "vegso_rothadas",
+    "type": [
+      "Bűbáj",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Leah",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "reakció"
+    ]
+  },
+  {
+    "ID": 12311,
+    "name": "Leah halállovagja (2027)",
+    "text": "Ha sebzést okoz, egy pakli tetejéről dobj annyi lapot a gyűjtőbe vagy a Semmibe, amennyit sebzett.  Lényeid az ellenfelet sebezve, annak max. ÉP-jét is csökkenti. (S), feltámad. (J): célpont lap a Semmibe kerül.",
+    "link": "leah_halallovagja_2027",
+    "type": [
+      "Kalandozó",
+      "troll",
+      "repül",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Leah",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12310,
+    "name": "Hullarobbanás",
+    "text": "Ellenfeled és minden játékban lévő lény sebződik annyit, amennyi lény van a két gyűjtőben összesen (max. 7-et). Ha gyűjtőbe kerül lényed a Hullarobbanástól, húzz 1 lapot és kapsz 2_VP-t!",
+    "link": "hullarobbanas",
+    "type": [
+      "Azonnali",
+      "reakció drágítás",
+      "életkioltó"
+    ],
+    "color": [
+      "Leah",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "húzás",
+      "erőforrás",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12309,
+    "name": "Élőholt tigris (2027)",
+    "text": "X max 3. Kijátszásakor egy pakli tetejéről dobj 2*X lapot a gyűjtőbe vagy a Semmibe, majd az Élőholt tigris átkerül ellenfeled tartalékjába, 1 elmúlásjelzővel.  Jelenés, (1): dobj 3 lapot a paklid tetejéről a gyűjtőbe!",
+    "link": "eloholt_tigris_2027",
+    "type": [
+      "Szörny",
+      "élőholt",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Leah",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": []
+  },
+  {
+    "ID": 12308,
+    "name": "Borzalmasan motyogó (2027)",
+    "text": "Semlegesítés: lap. Kijátszásakor dobj egy pakli tetejéről 5 lapot a gyűjtőbe, vagy 8-at a Semmibe!",
+    "link": "borzalmasan_motyogo_2027",
+    "type": [
+      "Szörny",
+      "motyogó",
+      "élőholt",
+      "repül",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Leah",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12307,
+    "name": "Lohd Haven kockája",
+    "text": "Mutass 3 lapot a gyűjtődből és az asztalodról, aminek különböző a típusa, és nincs a nevében r betű: húzz 3 lapot, mutasd meg őket, aminek van r betű a nevében, azt dobd a Semmibe!",
+    "link": "lohd_haven_kockaja",
+    "type": [
+      "Általános",
+      "ősmágia",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Fairlight",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás"
+    ]
+  },
+  {
+    "ID": 12306,
+    "name": "Lohd Haven góleme",
+    "text": "Költségéből 1_VP-t helyettesíthetsz 1 gólem semmizésével. Nem cserélhet gazdát. Ellenfeled olyan lappal nem tud rá reagálni vagy hatni, aminek a nevében van r betű. Ellenfeled lapjai +1_VP-be kerülnek, aminek van a nevében r betű, +2_VP-be.",
+    "link": "lohd_haven_goleme",
+    "type": [
+      "Szörny",
+      "gólem",
+      "repül"
+    ],
+    "color": [
+      "Fairlight",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12305,
+    "name": "Fairlight állovagja (2027)",
+    "text": "Ha sebzést okoz, kapsz 1_VP-t vagy 1 Elektrogömböt.  Minden _* költséget fizethetsz VP-ből. (S), feltámad. (J): kör végén húzz 2 lapot!",
+    "link": "fairlight_allovagja_2027",
+    "type": [
+      "Kalandozó",
+      "gnóm",
+      "repül",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Fairlight",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "erőforrás",
+      "sebzés",
+      "token"
+    ]
+  },
+  {
+    "ID": 12304,
+    "name": "Enkala laboratóriuma (2027)",
+    "text": "Anti-blokkolás: 4. Nem cserélhet gazdát. (K): kapsz 1 aktív Gólem szilánkot 1 erőjelzővel. Minden Gólem szilánkod képessége +1-et sebez.",
+    "link": "enkala_laboratoriuma_2027",
+    "type": [
+      "Építmény",
+      "háló",
+      "repül"
+    ],
+    "color": [
+      "Fairlight",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "token"
+    ]
+  },
+  {
+    "ID": 12303,
+    "name": "Tudati kohézió (2027)",
+    "text": "Semlegesítés: forrás. Minden köröd végén kapsz 1_VP-t és gyógyulsz 4-et.  Kijátszásakor válassz: bűbájaid [[1]]-t kapnak vagy ellenfelednek +1_VP célozni őket.",
+    "link": "tudati_kohezio_2027",
+    "type": [
+      "Bűbáj",
+      "ősmágia"
+    ],
+    "color": [
+      "Elenios",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "erőforrás",
+      "gyógyulás"
+    ]
+  },
+  {
+    "ID": 12302,
+    "name": "Izmos manó (2027)",
+    "text": "Költségéből 2_VP-t helyettesíthetsz egy lap Semmibe dobásával. Kijátszásakor rakj rá 2 izom- vagy 4 erőjelzőt!",
+    "link": "izmos_mano_2027",
+    "type": [
+      "Szörny",
+      "manó",
+      "repül"
+    ],
+    "color": [
+      "Elenios",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12301,
+    "name": "Elmefacsarás (2027)",
+    "text": "Kompenzáció: húzz 1 lapot! Költségéből 1_VP-t helyettesíthetsz egy lapod Semmibe dobásával vagy semmizésével. Ellenfeled az előkészítő fázisában eggyel kevesebb VP-t kap. (K): ellenfeled veszít 1_VP-t és egy célpont sebződik 3-at.",
+    "link": "elmefacsaras_2027",
+    "type": [
+      "Bűbáj",
+      "-"
+    ],
+    "color": [
+      "Elenios",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "erőforrás",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12300,
+    "name": "Elenios lovagnője (2027)",
+    "text": "Ha sebzést okoz, célpontok közt eloszthatsz annyi álomjelzőt, amennyit sebzett.  Lapjaid nem veszíthetik el képességeiket, és nem cserélhetnek gazdát. (S), feltámad (J), vegyél le lapokról X jelzőt: célpont X-es költségű lapot ellopod.",
+    "link": "elenios_lovagnoje_2027",
+    "type": [
+      "Kalandozó",
+      "elf",
+      "repül",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Elenios",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "sebzés",
+      "lopás"
+    ]
+  },
+  {
+    "ID": 12299,
+    "name": "Diána (2027)",
+    "text": "Kijátszásakor ellenfeled eldob 2 véletlenszerű lapot, X a nagyobbik költsége (ha nem dobott, 0). (K), 1 szintlépés: célpont lény sebzése és ÉP-je kör végéig felcserélődik. (K), 2 szintlépés: egy célpont sebződik vagy gyógyul 2-t.",
+    "link": "diana_2027",
+    "type": [
+      "Kalandozó",
+      "alakváltó",
+      "repül",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Elenios",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "sebzés",
+      "gyógyulás",
+      "dobatás"
+    ]
+  },
+  {
+    "ID": 12298,
+    "name": "Varkaudar vajákos (2027)",
+    "text": "Ha ellenfeled kezdte több lappal a játékot, dönthetsz úgy, hogy költsége 1_VP. Semlegesítés: nem lény lap. (P): egy célpont lény sebződik vagy gyógyul 3-at.",
+    "link": "varkaudar_vajakos_2027",
+    "type": [
+      "Szörny",
+      "varkaudar",
+      "ősmágia"
+    ],
+    "color": [
+      "Dornodon",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "sebzés",
+      "gyógyulás"
+    ]
+  },
+  {
+    "ID": 12297,
+    "name": "Dornodon lovagnője (2027)",
+    "text": "Minden sebzésed tűzsebzés. (K), ha sebzést okoz, egy célpont sebződik 3-at.  (S), feltámad. (J): célpont lap elveszti minden speciális képességét, és kapsz 1 Dobótőrt.",
+    "link": "dornodon_lovagnoje_2027",
+    "type": [
+      "Kalandozó",
+      "árnymanó",
+      "repül",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Dornodon",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "sebzés",
+      "token"
+    ]
+  },
+  {
+    "ID": 12296,
+    "name": "Bíborfül (2027)",
+    "text": "Ha aktivizálódik, kapsz 1 Dobótőrt. (K), áldozz fel egy Dobótőrt vagy árnymanót: megakadályoz egy forrást, ami lényedre hatna.",
+    "link": "biborful_2027",
+    "type": [
+      "Kalandozó",
+      "árnymanó"
+    ],
+    "color": [
+      "Dornodon",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "sebzés",
+      "token"
+    ]
+  },
+  {
+    "ID": 12295,
+    "name": "Orgling mágus (2027)",
+    "text": "Játékban levő és kijátszott orglingjaid {{1}}-t kapnak. (P): ellenfeled max. ÉP-je csökken  _etnikum-et (de max. 5-öt), te pedig gyógyulsz ugyanennyit. (J): vegyél vissza egy varázslatot a gyűjtődből!",
+    "link": "orgling_magus_2027",
+    "type": [
+      "Szörny",
+      "orgling",
+      "háló",
+      "repül"
+    ],
+    "color": [
+      "Chara-din",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "sebzés",
+      "gyógyulás",
+      "visszavétel"
+    ]
+  },
+  {
+    "ID": 12294,
+    "name": "Orgling bűzpermetező (2027)",
+    "text": "_etnikum, ha e körben nem áldozástól legalább 2 lapod a gyűjtőbe került: rakd játékba a kezedből (de egy körben csak 1-et)! Kijátszásakor játékba rakhatsz a gyűjtődből egy fix költségű, asztalon maradó lapot.",
+    "link": "orgling_buzpermetezo_2027",
+    "type": [
+      "Szörny",
+      "orgling",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Chara-din",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "visszavétel"
+    ]
+  },
+  {
+    "ID": 12293,
+    "name": "Dúvad (2027)",
+    "text": "Anti-mágia: 0. (J): egy célpont sebződik 3-at. Ha egy játékos vagy lény (kivéve Dúvad) sebződik, rakj a Dúvadra annyi erőjelzőt, amennyi a sebzés volt, de egy körben max. 3-at. Vegyél le róla 2 erőjelzőt: célpont lap a gyűjtőbe kerül.",
+    "link": "duvad_2027",
+    "type": [
+      "Szörny",
+      "thargodan",
+      "repül"
+    ],
+    "color": [
+      "Chara-din",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12292,
+    "name": "Chara-din káoszlovagja (2027)",
+    "text": "Ha sebzést okoz, ellenfeled eldob 1 véletlenszerű lapot.  Ellenfeled nem dobathat tőled lapot. (S), feltámad. (J), (X): játssz ki egy X-es költségű lapot ingyen egy gyűjtőből!",
+    "link": "chara-din_kaoszlovagja_2027",
+    "type": [
+      "Kalandozó",
+      "thargodan",
+      "repül",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Chara-din",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "sebzés",
+      "dobatás",
+      "visszavétel"
+    ]
+  },
+  {
+    "ID": 12291,
+    "name": "Az Éjtorony mágusa (2027)",
+    "text": "(S), 1_VP vagy _etnikum_etnikum: keress elő egy gonosz jellemű lapot! (J): kapsz 1 Dobótőrt.",
+    "link": "az_ejtorony_magusa_2027",
+    "type": [
+      "Kalandozó",
+      "árnymanó",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Chara-din",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "keresés",
+      "token"
+    ]
+  },
+  {
+    "ID": 12290,
+    "name": "Perta pegazusa",
+    "text": "X annyi, ahány különböző színű lap van játékban. Nem lehet forrás célpontja. (S): egy célpont sebződik X-et.  (J): kör végén húzz X-1 lapot (max. 2-t)!",
+    "link": "perta_pegazusa",
+    "type": [
+      "Szörny",
+      "pegazus",
+      "repül"
+    ],
+    "color": [
+      "Bufa",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12289,
+    "name": "Bufa lovagnője (2027)",
+    "text": "Ha sebzést okoz, keress elő 1 színtelen, Bufa vagy kétszínű lapot! Bármilyen _etnikum-nek mutathatod. (S), feltámad. (J): kapsz 1 Torport.",
+    "link": "bufa_lovagnoje_2027",
+    "type": [
+      "Kalandozó",
+      "mutáns",
+      "repül",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Bufa",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "keresés",
+      "sebzés",
+      "token"
+    ]
+  },
+  {
+    "ID": 12288,
+    "name": "Zu'lit familiárisa (2027)",
+    "text": "Kedvelt lap: _villám. (J2), (S): a következő _villám lapod 1_VP-vel olcsóbb lesz (de nem mehet így 1_VP alá). (J), (1), ha van villám lapod játékban vagy gyűjtőben: kapsz 1 Elektrogömböt.",
+    "link": "zulit_familiarisa_2027",
+    "type": [
+      "Követő",
+      "epikus"
+    ],
+    "color": [
+      "Színtelen",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "erőforrás",
+      "token"
+    ]
+  },
+  {
+    "ID": 12287,
+    "name": "Valsirah, a tündöklő (2027)",
+    "text": "Kedvelt lap: főnix. (J2), (S): a következő főnixed 1_VP-vel olcsóbb lesz (de nem mehet így 1_VP alá). (J), ha van játékban főnixed: egy célpont sebződik 2-t (nem módosítható).",
+    "link": "valsirah_a_tundoklo_2027",
+    "type": [
+      "Követő",
+      "epikus"
+    ],
+    "color": [
+      "Színtelen",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "erőforrás",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12286,
+    "name": "Phukhi (2027)",
+    "text": "Kedvelt lap: orgling. (J2), (S): a következő orglingod 1_VP-vel olcsóbb lesz (de nem mehet így 1_VP alá). (S), semmizd ki 2 orglingodat: rakj 1 orglingodra 1 életjelzőt!",
+    "link": "phukhi_2027",
+    "type": [
+      "Követő",
+      "epikus"
+    ],
+    "color": [
+      "Színtelen",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "erőforrás"
+    ]
+  },
+  {
+    "ID": 12285,
+    "name": "Legendás pegazus (2027)",
+    "text": "Kedvelt lap: pegazus. (J2), (S): a következő pegazusod 1_VP-vel olcsóbb lesz (de költsége nem mehet így 1_VP alá). A pegazusaidra nem vonatkozik a 3 szín korlát (akkor sem, ha ezt a követőt kikapcsolják).",
+    "link": "legendas_pegazus_2027",
+    "type": [
+      "Követő",
+      "epikus"
+    ],
+    "color": [
+      "Színtelen",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "erőforrás"
+    ]
+  },
+  {
+    "ID": 12284,
+    "name": "Átkozott követő",
+    "text": "Ellenfeled követője nem működik.",
+    "link": "atkozott_koveto",
+    "type": [
+      "Követő",
+      "-"
+    ],
+    "color": [
+      "Színtelen",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": []
+  },
+  {
+    "ID": 12283,
+    "name": "A torzak hercege (2027)",
+    "text": "Kedvelt lap: Thargodan. (J2), (S): A következő Thargodanod 1_VP-vel olcsóbb lesz (de nem mehet így 1_VP alá). (S), mutass 2 Thargodant a gyűjtődből, ill. asztalodról: kapsz 1 _*-t. Egy körben csak az egyik képességét használhatod.",
+    "link": "a_torzak_hercege_2027",
+    "type": [
+      "Követő",
+      "epikus"
+    ],
+    "color": [
+      "Színtelen",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "erőforrás"
+    ]
+  },
+  {
+    "ID": 12282,
+    "name": "Szupermorf",
+    "text": "Ha ellenfeled megszüntette a követőded, költsége 1_VP, és semlegesítés: húzó vagy kereső forrás. (K): választott altípusát megváltoztatod. Kettő _etnikum-nek számít. (J): kör végén húzz 1 lapot!",
+    "link": "szupermorf",
+    "type": [
+      "Szörny",
+      "morf",
+      "ősmágia",
+      "repül"
+    ],
+    "color": [
+      "Színtelen",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "húzás"
+    ]
+  },
+  {
+    "ID": 12281,
+    "name": "A megváltás ideje (2027)",
+    "text": "(J): keress elő vagy a gyűjtődből vegyél vissza egy avatárt! (S): a következő avatárod 1_VP-vel olcsóbb lesz (de nem mehet így 1_VP alá).",
+    "link": "a_megvaltas_ideje_2027",
+    "type": [
+      "Bűbáj",
+      "-"
+    ],
+    "color": [
+      "Színtelen",
+      "Nincs"
+    ],
+    "commonness": "uncommon",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "keresés",
+      "erőforrás"
+    ]
+  },
+  {
+    "ID": 12280,
+    "name": "Szerencsegaras",
+    "text": "Kijátszásakor dobj egy kockával, és gyógyulsz annyit, amennyit dobtál. (J): kapsz 1_VP-t (kivéve 1. körben), és húzz 1 lapot!",
+    "link": "szerencsegaras",
+    "type": [
+      "Tárgy",
+      "-"
+    ],
+    "color": [
+      "Tharr",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "erőforrás",
+      "gyógyulás"
+    ]
+  },
+  {
+    "ID": 12279,
+    "name": "Manabomba",
+    "text": "(1), áldozd fel: egy célpont sebződik eggyel többet, mint ahány VP-je van célpont játékosnak (játékosba max. 9-et sebezhetsz). Halálsikoly: ellenfeled elveszti minden VP-jét.",
+    "link": "manabomba",
+    "type": [
+      "Tárgy",
+      "moa"
+    ],
+    "color": [
+      "Tharr",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12278,
+    "name": "Háborús vészhelyzet",
+    "text": "(J): kör végén húzz 2 lapot! Ellenfelednek mindig annyi lényét kell bemozgatni az őrposztba, amennyit csak tud, és minden őrposztban lévő lényét köteles kijelölni támadónak.",
+    "link": "haborus_veszhelyzet",
+    "type": [
+      "Bűbáj",
+      "-"
+    ],
+    "color": [
+      "Tharr",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás"
+    ]
+  },
+  {
+    "ID": 12277,
+    "name": "Ezüstgólem (2027)",
+    "text": "(K), áldozd fel egy lapod: célpont nem lény lap a gyűjtőbe kerül, vagy megakadályoz egy nem lény lapot, vagy célpont jelző kikerül a játékból.",
+    "link": "ezustgolem_2027",
+    "type": [
+      "Szörny",
+      "gólem",
+      "repül"
+    ],
+    "color": [
+      "Tharr",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "reakció",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12276,
+    "name": "Sheran áldása (2027)",
+    "text": "Max. ÉP-re gyógyulsz, és a kör további részében minden téged ért sebzés 0-ra csökken, VAGY célpont célpont lény kap 1 élet- és 1 izomjelzőt.",
+    "link": "sheran_aldasa_2027",
+    "type": [
+      "Azonnali",
+      "ősmágia",
+      "védekezés"
+    ],
+    "color": [
+      "Sheran",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "gyógyulás"
+    ]
+  },
+  {
+    "ID": 12275,
+    "name": "Savszövő",
+    "text": "2-es mérgezés. (K), ha egy lényre méregjelző kerül, egy célpont sebződik annyit, ahány méregjelző került a lényre.",
+    "link": "savszovo",
+    "type": [
+      "Szörny",
+      "pók",
+      "háló",
+      "repül",
+      "sav"
+    ],
+    "color": [
+      "Sheran",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12274,
+    "name": "Sárkánykígyó csemete (2027)",
+    "text": "1-es mérgezés. (P): Semmizés: 1, és egy célpont sebződik 1-et. 1_VP, áldozd fel: kapsz 1 Ifjú sárkánykígyót.",
+    "link": "sarkanykigyo_csemete_2027",
+    "type": [
+      "Szörny",
+      "sárkány",
+      "kígyó",
+      "repül"
+    ],
+    "color": [
+      "Sheran",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "semmizés",
+      "token"
+    ]
+  },
+  {
+    "ID": 12273,
+    "name": "Méregfélelem (2027)",
+    "text": "Kijátszásakor és minden előkészítő fázisodban kapsz 1 Fekete özvegyet. (J): húzz 1 lapot!",
+    "link": "meregfelelem_2027",
+    "type": [
+      "Bűbáj",
+      "-"
+    ],
+    "color": [
+      "Sheran",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "token"
+    ]
+  },
+  {
+    "ID": 12272,
+    "name": "Hártyás Lemúr (2027)",
+    "text": "2-es mérgezés. Kijátszásakor célpont  lap a gyűjtőbe kerül, vagy ossz el célpontok közt 3 méregjelzőt!",
+    "link": "hartyas_lemur_2027",
+    "type": [
+      "Szörny",
+      "repül"
+    ],
+    "color": [
+      "Sheran",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12271,
+    "name": "Vándor, a tündöklő (2027)",
+    "text": "Kijátszásakor keress elő vagy vegyél vissza a gyűjtődből egy kalandozót, pegazust vagy blokkoló lapot! (S): gyógyulsz 3-at vagy blokkolás: 3.",
+    "link": "vandor_a_tundoklo_2027",
+    "type": [
+      "Szörny",
+      "pegazus",
+      "repül",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "keresés",
+      "sebzés",
+      "gyógyulás",
+      "visszavétel"
+    ]
+  },
+  {
+    "ID": 12270,
+    "name": "Rhatt kisebb bajnoka (2027)",
+    "text": "Blokkolás: 2. Ha sebzést okoz, rakj rá 1 izomjelzőt! (K), 1 szintlépés: célpont jelző kikerül a játékból.",
+    "link": "rhatt_kisebb_bajnoka_2027",
+    "type": [
+      "Kalandozó",
+      "törpe",
+      "repül"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12269,
+    "name": "Magmarobbanás (2027)",
+    "text": "Blokkolás: 2. X különböző színű célpont lap a gyűjtőbe kerül, Semmizés: X, és egy célpont sebződik X-et.",
+    "link": "magmarobbanas_2027",
+    "type": [
+      "Azonnali",
+      "tűz"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12268,
+    "name": "Dharosz apródja (2027)",
+    "text": "Blokkolás: 1. Kijátszásakor húzz 1 lapot! (S): célpont lény kap 1 erőjelzőt. (K), 1 szintlépés: Semmizés: 1.",
+    "link": "dharosz_aprodja_2027",
+    "type": [
+      "Kalandozó",
+      "törpe",
+      "repül"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "sebzés",
+      "semmizés"
+    ]
+  },
+  {
+    "ID": 12267,
+    "name": "Ametiszt fókuszkristály (2027)",
+    "text": "(S): gyógyulsz 2-t és kapsz 1 _*-t. (K), _etnikum_etnikum: Semmizés: 2. (J): húzz 1 lapot, vagy egy célpont sebződik annyit, ahány _*-ed van.",
+    "link": "ametiszt_fokuszkristaly_2027",
+    "type": [
+      "Tárgy",
+      "fókuszkristály",
+      "ősmágia"
+    ],
+    "color": [
+      "Rhatt",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "erőforrás",
+      "sebzés",
+      "gyógyulás",
+      "semmizés"
+    ]
+  },
+  {
+    "ID": 12266,
+    "name": "Napkirály hálája (2027)",
+    "text": "Célpont nem jó jellemű lap a gyűjtőbe kerül. Kijátszhatod +1_VP,-ért ekkor célpont lényre rakj 1 életjelzőt! Jelenés, 3_VP: kapsz 1 Raia tókent.",
+    "link": "napkiraly_halaja_2027",
+    "type": [
+      "Azonnali",
+      "védekezés"
+    ],
+    "color": [
+      "Raia",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "token"
+    ]
+  },
+  {
+    "ID": 12265,
+    "name": "Lovaggá ütés (2027)",
+    "text": "Keress elő vagy vegyél vissza a gyűjtődből egy kalandozót!",
+    "link": "lovagga_utes_2027",
+    "type": [
+      "Általános",
+      "-"
+    ],
+    "color": [
+      "Raia",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "keresés",
+      "visszavétel"
+    ]
+  },
+  {
+    "ID": 12264,
+    "name": "Alanori Krónika (2027)",
+    "text": "(J): keresd elő Borax krónikását! (S), semmizz ki egy X-es költségű kalandozót: célpont kalandozó kap X+1 erőjelzőt.",
+    "link": "alanori_kronika_2027",
+    "type": [
+      "Tárgy",
+      "-"
+    ],
+    "color": [
+      "Raia",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "keresés"
+    ]
+  },
+  {
+    "ID": 12263,
+    "name": "A béke kezdete",
+    "text": "Gyógyulsz 12-t és a kör végén húzz 2 lapot! A kör végéig a játékosok nem sebződhetnek.",
+    "link": "a_beke_kezdete",
+    "type": [
+      "Azonnali",
+      "ősmágia",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Raia",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "gyógyulás"
+    ]
+  },
+  {
+    "ID": 12262,
+    "name": "Yeti mágus (2027)",
+    "text": "(S): egy célpont sebződik annyit, ahány dermesztésjelző van játékban. (K): rakj célpont lapra 1 dermesztésjelzőt!",
+    "link": "yeti_magus_2027",
+    "type": [
+      "Szörny",
+      "yeti",
+      "hideg"
+    ],
+    "color": [
+      "Leah",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12261,
+    "name": "Sorvasztó érintés (2027)",
+    "text": "Ha költsége 1_VP, célpont lény, ha 2_VP, célpont lap a Semmibe kerül. Ha a gyűjtődből a Semmibe kerül, kapsz 1_VP-t (2. körtől).",
+    "link": "sorvaszto_erintes_2027",
+    "type": [
+      "Azonnali",
+      "motyogó",
+      "védekezés"
+    ],
+    "color": [
+      "Leah",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "erőforrás"
+    ]
+  },
+  {
+    "ID": 12260,
+    "name": "Halálzóna",
+    "text": "(S): kapsz 1 gonosz jellemű tókent. Jelenés: rakj a gyűjtődből 1 tókent a játékba!",
+    "link": "halalzona",
+    "type": [
+      "Bűbáj",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Leah",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "token"
+    ]
+  },
+  {
+    "ID": 12259,
+    "name": "Fagyasztó érintés",
+    "text": "Rakj célpont lapra 1 dermesztésjelzőt! Célpont lap passzivizálódik, majd a gyűjtőbe kerül. Ha nem _védekezés, kapsz 1 Jégcsapot.",
+    "link": "fagyaszto_erintes",
+    "type": [
+      "Azonnali",
+      "védekezés",
+      "hideg"
+    ],
+    "color": [
+      "Leah",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "token"
+    ]
+  },
+  {
+    "ID": 12258,
+    "name": "Erősödő motyogás",
+    "text": "Ha _etnikum, költsége [1]. Kijátszása köre végén húzz 1 lapot! Azok a források, amik pakliból dobatnak lapot a Semmibe, +1 lapot dobatnak.",
+    "link": "erosodo_motyogas",
+    "type": [
+      "Bűbáj",
+      "motyogó"
+    ],
+    "color": [
+      "Leah",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás"
+    ]
+  },
+  {
+    "ID": 12257,
+    "name": "Rughar erszénye (2027)",
+    "text": "Ellopod a lényt, akire rakod. Ha Rughar erszénye kikerül a játékból, a lény a Semmibe kerül. Áramlás: kör végén húzz 1 lapot!",
+    "link": "rughar_erszenye_2027",
+    "type": [
+      "Tárgy",
+      "KF",
+      "védekezés"
+    ],
+    "color": [
+      "Fairlight",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "lopás"
+    ]
+  },
+  {
+    "ID": 12256,
+    "name": "Mestermágus (2027)",
+    "text": "(K), [1]: célpont lap aktivizálódik vagy passzivizálódik, és a Mestermágus kap egy +1/+1-es erőjelzőt. (J): célpont lap aktivizálódik vagy passzivizálódik.",
+    "link": "mestermagus_2027",
+    "type": [
+      "Kalandozó",
+      "gnóm",
+      "repül"
+    ],
+    "color": [
+      "Fairlight",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12255,
+    "name": "Kőgólem (2027)",
+    "text": "Minden, lényeidet ért sebzés 1-gyel kevesebb. (K), ha sebződik, kapsz 1 Gólem szilánkot. (S), áldozd fel 1 lényed: húzz 1 lapot!",
+    "link": "kogolem_2027",
+    "type": [
+      "Szörny",
+      "gólem",
+      "repül"
+    ],
+    "color": [
+      "Fairlight",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "token"
+    ]
+  },
+  {
+    "ID": 12254,
+    "name": "Acélgólem (2027)",
+    "text": "Minden gólemed költsége 1_VP-vel olcsóbb (de nem mehet így 1_VP alá). Nem cserélhet gazdát. (K): Semmizés: 1. Jelenés: kapsz 1 Gólem szilánkot.",
+    "link": "acelgolem_2027",
+    "type": [
+      "Szörny",
+      "gólem",
+      "ősmágia"
+    ],
+    "color": [
+      "Fairlight",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "erőforrás",
+      "semmizés",
+      "token"
+    ]
+  },
+  {
+    "ID": 12253,
+    "name": "Sárkányfióka (2027)",
+    "text": "Ha a gyűjtőbe kerül, keress elő, vagy vegyél vissza a gyűjtődből egy sárkányt!",
+    "link": "sarkanyfioka_2027",
+    "type": [
+      "Szörny",
+      "sárkány",
+      "tűz",
+      "repül"
+    ],
+    "color": [
+      "Elenios",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "keresés",
+      "visszavétel"
+    ]
+  },
+  {
+    "ID": 12252,
+    "name": "Ómang, a veszedelmes",
+    "text": "Kijátszásakor: egy célpont lényt a gyűjtőbe küldhetsz, és rakj Ómangra annyi erőjelzőt, amennyi a célpont költsége volt.",
+    "link": "omang_a_veszedelmes",
+    "type": [
+      "Szörny",
+      "repül"
+    ],
+    "color": [
+      "Elenios",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12251,
+    "name": "Éhező bestia (2027)",
+    "text": "Semlegesítés: olyan lény, aminek nincs (J) képessége.",
+    "link": "ehezo_bestia_2027",
+    "type": [
+      "Szörny",
+      "féreg",
+      "oltalom: 1"
+    ],
+    "color": [
+      "Elenios",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12250,
+    "name": "Pirkitgólem (2027)",
+    "text": "(K), ha megsebzi az ellenfelet vagy megöl egy lényt: célpont lényen sebezhetsz 2-vel többet, mint ahány gólemed vagy _tűz lapod van játékban.",
+    "link": "pirkitgolem_2027",
+    "type": [
+      "Szörny",
+      "gólem",
+      "tűz",
+      "repül"
+    ],
+    "color": [
+      "Dornodon",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12249,
+    "name": "Nuk uzsorája (2027)",
+    "text": "Egy célpont sebződik 3-at.  Jelenés, (1): megakadályoz egy max. 2-es költségű varázslatot.",
+    "link": "nuk_uzsoraja_2027",
+    "type": [
+      "Azonnali",
+      "-"
+    ],
+    "color": [
+      "Dornodon",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12248,
+    "name": "Ifjú tolvaj",
+    "text": "Annyiszor +1/+1-et kap, ahány árnymanód és Dobótőröd van játékban. (J): célpont _etnikum költségű nem lény lapot ellopod.",
+    "link": "ifju_tolvaj",
+    "type": [
+      "Kalandozó",
+      "árnymanó"
+    ],
+    "color": [
+      "Dornodon",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "lopás"
+    ]
+  },
+  {
+    "ID": 12247,
+    "name": "Feltépett sebek",
+    "text": "Ellenfeled sebződik annyit, amennyit ebben a körben gyógyult, majd max. ÉP-je is csökken ennyivel. Jelenés, 1_VP: megakadályoz egy gyógyító forrást.",
+    "link": "feltepett_sebek",
+    "type": [
+      "Azonnali",
+      "-"
+    ],
+    "color": [
+      "Dornodon",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "reakció",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12246,
+    "name": "Végső feledés (2027)",
+    "text": "Semmizés: 4, és húzz 1 lapot! Kijátszhatod +1_VP-ért is, ekkor célpont lap a gyűjtőbe kerül.",
+    "link": "vegso_feledes_2027",
+    "type": [
+      "Azonnali",
+      "védekezés"
+    ],
+    "color": [
+      "Chara-din",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "leszedés",
+      "húzás",
+      "semmizés"
+    ]
+  },
+  {
+    "ID": 12245,
+    "name": "Orgling hős (2027)",
+    "text": "Kompenzáció és halálsikoly: kapsz 2 Orgling kártevőt, vagy húzz 1 lapot! Ellenfeled minden kézből kijátszott lapja után veszít 2 max. ÉP-t.",
+    "link": "orgling_hos_2027",
+    "type": [
+      "Szörny",
+      "orgling"
+    ],
+    "color": [
+      "Chara-din",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "token"
+    ]
+  },
+  {
+    "ID": 12244,
+    "name": "Orgling disznó (2027)",
+    "text": "Kijátszásakor húzz 1 lapot!  Ellenfeled minden célzó forrása annyi VP-vel drágább, mint ahány orglingod van játékban (de max. 3).",
+    "link": "orgling_diszno_2027",
+    "type": [
+      "Szörny",
+      "orgling",
+      "reakció drágítás"
+    ],
+    "color": [
+      "Chara-din",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás",
+      "sebzés"
+    ]
+  },
+  {
+    "ID": 12243,
+    "name": "Manatompító",
+    "text": "Ellenfeled nem kaphat VP-t az előkészítő fázison kívül. (J), 1_VP: húzz 1 lapot!",
+    "link": "manatompito",
+    "type": [
+      "Tárgy",
+      "ősmágia"
+    ],
+    "color": [
+      "Színtelen",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "húzás"
+    ]
+  },
+  {
+    "ID": 12242,
+    "name": "Mágusiskola, 1. szint (2027)",
+    "text": "(S): kapsz 1_VP-t (csak a 2. körtől) vagy gyógyulsz 3-at.",
+    "link": "magusiskola_1_szint_2027",
+    "type": [
+      "Építmény",
+      "ősmágia",
+      "repül"
+    ],
+    "color": [
+      "Színtelen",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268,
+      276,
+      266
+    ],
+    "flags": [
+      "erőforrás"
+    ]
+  },
+  {
+    "ID": 12241,
+    "name": "Avatáridéző",
+    "text": "Kijátszása nem számít a _háló-ba. Kijátszásakor keress elő egy avatárt vagy egy lapot, aminek a nevében a lovag szó szerepel!",
+    "link": "avataridezo",
+    "type": [
+      "Szörny",
+      "morf"
+    ],
+    "color": [
+      "Színtelen",
+      "Nincs"
+    ],
+    "commonness": "common",
+    "editions": [
+      268
+    ],
+    "flags": [
+      "keresés"
+    ]
+  },
+  {
+    "ID": 12529,
+    "name": "Thu'zad diadala",
+    "text": "Keress elő egy Raia lapot! Ha a gyűjtődben van, költs el annyi VP-t, amennyi lap van a gyűjtődben, majd rakd a Semmibe: vegyél vissza max. 3 lapot a gyűjtődből a kezedbe!",
+    "link": "thuzad_diadala",
+    "type": [
+      "Általános",
+      "szingularitás"
+    ],
+    "color": [
+      "Raia",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      278
+    ],
+    "flags": [
+      "keresés",
+      "visszavétel"
+    ]
+  },
+  {
+    "ID": 12528,
+    "name": "Mamba",
+    "text": "4-es mérgezés. Újrahasznosítás: 2. Ha a gyűjtőbe kerül, minden játékosnak a kezéből egy általa választott lapot a Semmibe kell dobnia.",
+    "link": "mamba",
+    "type": [
+      "Szörny",
+      "óriás",
+      "kígyó",
+      "repül"
+    ],
+    "color": [
+      "Sheran",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      278
+    ],
+    "flags": [
+      "sebzés",
+      "gyógyulás",
+      "dobatás",
+      "semmizés"
+    ]
+  },
+  {
+    "ID": 12510,
+    "name": "Destabilizáló morf",
+    "text": "Kompenzáció: húzz 1 lapot! Minden lény a következő kompenzációt kapja: \"húzz 1 lapot!\" Halálsikoly: kapsz 2_VP-t.",
+    "link": "destabilizalo_morf",
+    "type": [
+      "Szörny",
+      "morf",
+      "ősmágia",
+      "repül"
+    ],
+    "color": [
+      "Színtelen",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      279,
+      276
+    ],
+    "flags": [
+      "húzás",
+      "erőforrás"
+    ]
+  },
+  {
+    "ID": 12509,
+    "name": "Őrült Szajonn (2027)",
+    "text": "Kijátszásakor ellenfeled eldob 2 véletlenszerű lapot a kezéből. (E), _etnikum vagy 1 szintlépés: kapsz 1 Dobótőrt.",
+    "link": "orult_szajonn_2027",
+    "type": [
+      "Kalandozó",
+      "árnymanó"
+    ],
+    "color": [
+      "Chara-din",
+      "Nincs"
+    ],
+    "commonness": "rare",
+    "editions": [
+      279
+    ],
+    "flags": [
+      "dobatás"
+    ]
   }
 ]
