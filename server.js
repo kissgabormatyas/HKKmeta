@@ -11,7 +11,7 @@ const datasets = {
     classic: {
       topcardsPath: "./data/topcards-classic.csv",
       orangeCardsPath: "./data/orange-classic.csv",
-      period: "2026.12.12 - 2026.12.13."
+      period: "2026.12.12 - 2026.12.17."
     },
     tm: {
       topcardsPath: "./data/topcards-tm.csv",
